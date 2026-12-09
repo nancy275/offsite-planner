@@ -1,0 +1,756 @@
+{
+ "meta": {
+  "researched_on": "2026-12-06",
+  "notes": [
+   "Research only from public web pages; no hotel was contacted and no form was submitted.",
+   "Nightly rates are public/OTA snapshots for comparable peak-season dates (late Feb is peak ski season), not live quotes for Feb 26-28 or Mar 5-7, 2027. Rates exclude taxes and the resort fees most of these properties add ($40-70/night).",
+   "travel_from_sfo.total_hrs = flight + about 0.5 h to deplane and pick up a car/shuttle + drive. It does NOT include check-in and security time at SFO; add about 1-1.5 h for that if 'door-to-door' starts before SFO security.",
+   "Group-sales emails: only addresses seen on an official page or a reputable listing are given; email_source says which. Where no address is published, email is null."
+  ]
+ },
+ "excluded_or_considered": [
+  {
+   "name": "Stein Eriksen Lodge Deer Valley (UT)",
+   "reason": "MICHELIN Key, Forbes Five-Star and big meeting space (179 rooms, about 14,300 sq ft indoor), but February rates are about $1,275-2,000+/night, far over budget.",
+   "source": "https://www.oxfordski.com/luxury-ski-chalets-hotels/united-states/deer-valley-utah/stein-eriksen-lodge/"
+  },
+  {
+   "name": "Waldorf Astoria Park City (UT)",
+   "reason": "CNT Readers' Choice 2025 No. 1 Mountain West resort, but only about 4,000 sq ft indoor meeting space and peak rates over budget.",
+   "source": "https://www.cvent.com/venues/park-city/hotel/waldorf-astoria-park-city/venue-71f6ba22-505f-46b8-af9f-feacc03e6e8d"
+  },
+  {
+   "name": "Montage Deer Valley, Goldener Hirsch, The Lodge at Blue Sky, Washington School House (UT)",
+   "reason": "MICHELIN Key properties, but far over budget and/or too small for 41 rooms.",
+   "source": "https://usa.boutiquehotelier.com/michelin-key-hotels-2026-revealed-list/"
+  },
+  {
+   "name": "Hotel Becket (South Lake Tahoe)",
+   "reason": "Design-forward, but meeting space is only about 1,000 sq ft (largest room seats 30).",
+   "source": "https://visitlaketahoe.com/meetings/hotel-becket/"
+  },
+  {
+   "name": "Hyatt Centric Park City (UT)",
+   "reason": "Ski-in boutique-ish hotel with about 10,000 sq ft of space, but only about 105 rooms and peak pricing likely over budget; not researched further.",
+   "source": "https://www.cvent.com/venues/park-city/resort/hyatt-centric-park-city/venue-f97cb7c7-2ef4-4959-af1f-90b4e35dd9f4"
+  }
+ ],
+ "regions": [
+  {
+   "region": "Lake Tahoe (North/South Shore, Truckee, Olympic Valley, Northstar, Incline Village)",
+   "weather": {
+    "late_feb": "Tahoe City (lake level, 6,200 ft): avg high 41F, low 20F, about 41 in snow in Feb. Truckee: high 44F, low 16F, about 5 in precipitation, 44 in snow in Feb.",
+    "early_mar": "Tahoe City: high 45F, low 24F, about 32 in snow in Mar. Truckee: high 49F, low 21F, 4.35 in precipitation, 34 in snow.",
+    "summary": "Peak winter. Expect cold nights in the teens/20s F, highs in the 40s, and a good chance of at least one storm over any given weekend; February is typically the snowiest month.",
+    "source": "https://usclimatedata.com/climate/tahoe-city/california/united-states/usca1125 ; https://usclimatedata.com/climate/truckee/california/united-states/usca1163 (NOAA 1991-2020 normals)"
+   },
+   "travel_summary": "Fastest is fly SFO-Reno (RNO): United is the only nonstop carrier, about 4-6 flights/day, 1h02-1h24 scheduled. From RNO it is about 45-60 min to Incline Village/Northstar, about 1 h to Olympic Valley, and 1h15-1h30 to South Lake Tahoe/Stateline, so roughly 2.5-3 h from SFO departure to hotel. Driving from SFO is 190-200 miles (about 3.5-4 h with no traffic) but Friday-evening ski traffic on I-80 or US-50 routinely makes it 5-6+ h, and storms bring chain controls or full closures at Donner Summit (I-80) and Echo Summit (US-50). Mt. Rose Hwy (SR-431, 8,900 ft) from Reno to Incline also gets chain controls. Bottom line: everything passes the 4-hour rule by air via RNO in normal weather. Driving does not pass reliably on a Friday in February, and a storm can push either option past 4 h.",
+   "experience_summary": "A classic Sierra ski weekend: skiing and snowboarding at Palisades Tahoe, Northstar, Diamond Peak or Heavenly, plus sledding, snowshoeing, ice skating, sleigh rides and lake views for non-skiers. Kids' ski schools are excellent and the big resorts run kids' clubs, so parents can split between team sessions and the mountain. Evenings center on firepits, hot tubs and group dinners. North Shore (Olympic Valley/Incline/Northstar) is more polished and resort-like; South Shore (Stateline/Heavenly) is livelier, with casinos and Heavenly Village.",
+   "risks": [
+    "Storm risk: chain controls or closures on I-80 / US-50 / SR-431 / SR-89 can delay arrivals by hours; flights into RNO can divert in heavy snow or wind.",
+    "Peak-season pricing: late-Feb weekends are among the most expensive of the year at ski-adjacent hotels, and many add a $40-70/night resort fee plus paid parking.",
+    "Feb 26-28 is the weekend after Presidents' Day week (Presidents' Day 2027 is Feb 15), so less crowded than mid-Feb, but still peak. Mar 5-7 is generally a bit cheaper and the weather is a bit milder.",
+    "Altitude (6,200-8,000 ft) can bother young kids and some adults.",
+    "Many Bay Area families will be tempted to drive rather than fly; plan shuttles from RNO to avoid winter driving for people without 4WD or chains."
+   ],
+   "hotels": [
+    {
+     "name": "Everline Resort & Spa (Destination by Hyatt)",
+     "area": "Olympic Valley (Palisades Tahoe), CA",
+     "website": "https://www.everlineresort.com/",
+     "group_sales": {
+      "email": "ers-sales@everlineresort.com",
+      "email_source": "https://www.everlineresort.com/meetings-events/ (official meetings page). An agency staging copy of the site also lists ers-rfp@everlineresort.com and 530.584.4018.",
+      "phone": "530-412-7034 (main); 530.584.4018 (events sales, per site copy)",
+      "rfp_form_url": "https://www.everlineresort.com/meetings-events/start-planning/"
+     },
+     "rooms_total": 405,
+     "meeting_space": "33,000 sq ft indoor (47,750 sq ft indoor + outdoor) across 18-24 rooms; Alpine Ballroom 5,120 sq ft with 16 ft ceilings; Cascades private restaurant 3,000 sq ft. Max event capacity about 900. A 50-80 person plenary plus breakouts fits easily.",
+     "est_nightly_rate": {
+      "low": 400,
+      "high": 900,
+      "basis": "Peak ski season public rates: a 2026-27 ski-hotel guide gives about $400-900; Kayak shows February as the most expensive month (about $892 avg); a reviewer paid about $300 midweek in Feb 2025; a Feb 18-21, 2027 conference block is $349 (signals what a group rate can look like). Plus $55-62/night resort fee and $30 parking.",
+      "source": "https://www.kayak.com/Olympic-Valley-Hotels-The-Everline-Resort-And-Spa.6966477.ksp ; https://theboujist.com/articles/best-ski-hotels-lake-tahoe ; https://deepvaluetravel.com/everline-resort-review/"
+     },
+     "travel_from_sfo": {
+      "airport": "RNO (Reno-Tahoe)",
+      "flight_hrs": 1.1,
+      "drive_hrs": 1.0,
+      "total_hrs": 2.6,
+      "notes": "RNO to Olympic Valley is about 50 mi via I-80 and SR-89. Driving from SFO is about 3.5 h with no traffic, often 5+ h on a winter Friday. Passes the 4-hour rule by air."
+     },
+     "recognition": [
+      {
+       "name": "AAA Four Diamond (per resort)",
+       "url": "https://www.everlineresort.com/resort/"
+      },
+      {
+       "name": "Conde Nast Traveler top 50 ski hotels in North America (resort's own claim, year not stated)",
+       "url": "https://www.everlineresort.com/resort/"
+      }
+     ],
+     "activities": [
+      "Ski-in/ski-out via the resort's own chairlift into Palisades Tahoe; free shuttle to the Village at Palisades Tahoe for ski school and beginner terrain",
+      "Ice skating, sledding hill with sled rentals, 18 km of groomed cross-country and snowshoe trails",
+      "Three heated pools with a 120-ft water slide, hot tubs, full spa",
+      "Stargazing snowcat tours, dog sledding, sleigh rides, snowmobiling (bookable nearby)",
+      "Movie nights, Build-a-Bear-style crafts, game room"
+     ],
+     "family_friendly": "Strong. Year-round kids' club, daily kids' activities, a water slide, ice skating and sledding on site, and Palisades Tahoe ski school a short shuttle away.",
+     "vibe": "A large, polished slope-side mountain resort with its own lift, set in a meadow at the base of Palisades Tahoe. It feels like a self-contained ski village: ski all day, then pools, spa and fire pits, with real conference infrastructure inside.",
+     "photo_url": "https://d3reoryuvswlpk.cloudfront.net/assets/files/10826/best_meetings_hotel_in_olympic_valley.1920x1080.jpg?2nx4av",
+     "concerns": [
+      "Public weekend rates in late Feb can exceed $500-900; it needs a negotiated group rate to land in budget (the precedent $349 Feb 2027 group block suggests that is achievable).",
+      "$55+/night resort fee plus parking.",
+      "Big-box resort feel rather than boutique; design is upscale-mountain, not design-hotel.",
+      "Room count is variously listed as 405 (resort) and 321 (Cvent, likely group-bookable inventory); either way well above 41."
+     ],
+     "top_pick": true,
+     "sources": [
+      "https://www.everlineresort.com/meetings-events/",
+      "https://www.everlineresort.com/meetings-events/meeting-venues/",
+      "https://www.cvent.com/venues/olympic-valley/resort/everline-resort-spa-lake-tahoe/venue-be427fcf-9900-448f-b74e-9fda58c0c6d7",
+      "https://eturbonews.com/lake-tahoe-corporate-retreats-everline-resort-spa/",
+      "https://www.oyster.com/tahoe/hotels/resort-at-squaw-creek/",
+      "https://kidsareatrip.com/resort-at-squaw-creek-is-lake-tahoes-winter-wonderland/",
+      "https://www.kayak.com/Olympic-Valley-Hotels-The-Everline-Resort-And-Spa.6966477.ksp",
+      "https://theboujist.com/articles/best-ski-hotels-lake-tahoe",
+      "https://suitespot.com/en-US/luxury-hotels/united-states/lake-tahoe"
+     ],
+     "transport": {
+      "airport": "RNO",
+      "drive_miles": 45,
+      "drive_mins": 60,
+      "drive_mins_bad_weather_or_traffic": 120,
+      "options": [
+       {
+        "mode": "Hotel shuttle",
+        "time_mins": null,
+        "cost_estimate": null,
+        "notes": "Everline states it does NOT run airport shuttles; the concierge can arrange limo/shuttle services."
+       },
+       {
+        "mode": "Shared shuttle",
+        "time_mins": 100,
+        "cost_estimate": "North Lake Tahoe Express (Red route): $85/person each way for 1-3 people, $65/person for 4+ on one reservation (Oct 2026 rates); Ridebooker listed $115/seat on 2025-26 schedule.",
+        "notes": "Scheduled departures from RNO about 10:00, 12:00, 15:00, 18:30, 00:00; reservations required 24-36 h ahead. A group of 60-90 would swamp regular runs, so ask about a charter van."
+       },
+       {
+        "mode": "Charter coach (whole group)",
+        "time_mins": null,
+        "cost_estimate": "About $1,600-3,000 per 56-seat coach per day (broker ranges $165-410/hr, 5-hr minimums), so roughly $3,200-6,000 for one coach doing a Friday arrival + Sunday departure run; 60-90 people needs 2 coaches or a coach + minibus. Add 10-20% driver gratuity.",
+        "notes": "Best fit for a group that arrives on 2-3 coordinated flights. Real example: two 56-seat coaches, Reno to Hyatt Regency Lake Tahoe, quoted $2,400/day total ($1,200 per bus). Coaches carry chains; storm closures still apply. Estimates are from broker sites, not quotes."
+       },
+       {
+        "mode": "Rideshare/taxi",
+        "time_mins": 60,
+        "cost_estimate": "Roughly $70-110 UberX, $120-180 UberXL each way (estimate by distance; no direct published figure); surges in storms and on weekends.",
+        "notes": "Return pickups from Olympic Valley are hard to get; Lake Tahoe has few drivers."
+       },
+       {
+        "mode": "Private car service",
+        "time_mins": 60,
+        "cost_estimate": "About $529 one way for a luxury SUV (up to 5) via Ridebooker.",
+        "notes": "Book via concierge or Ridebooker."
+       },
+       {
+        "mode": "Rental car",
+        "time_mins": 60,
+        "cost_estimate": "About $70-150/day for an AWD SUV at RNO in peak ski season (estimate), plus hotel parking.",
+        "notes": "Book AWD/4WD with M+S (snow-rated) tires: under Caltrans/NDOT R2 chain control, which is the most common level, only 4WD/AWD on snow tires can skip chains, and most rental agreements forbid fitting chains. R3 or a storm closure stops everyone. Route is I-80 over to Truckee, then SR-89; I-80 at Donner Summit is the most frequently chain-controlled stretch."
+       }
+      ],
+      "getting_around": {
+       "car_needed": "No. Ski-in/ski-out via the resort chairlift plus a free shuttle to the Village; a car only helps for trips to Truckee or the lake.",
+       "walkable": "Resort grounds, its chairlift, sledding hill, ice rink and pools; the Village at Palisades is about a 5-minute drive (not a practical walk in snow).",
+       "nearest_town": "Truckee (also Tahoe City)",
+       "distance_to_town": "About 20 min to Truckee; about 15 min to Tahoe City",
+       "on_site_or_local_shuttle": "Free shuttle (covered by resort fee) to the Village at Palisades every 30 min, about 8:30am-10:45pm in winter. Free TART public buses and Palisades park-and-ride shuttles also serve Olympic Valley.",
+       "ski_or_activity_transport": "Resort Chair goes straight into Palisades Tahoe; shuttle to the Village base for ski school and rentals.",
+       "parking_per_night": "Self-park about $30/night; valet about $65/day"
+      },
+      "sources": [
+       "https://www.everlineresort.com/resort/know-before-you-go/",
+       "https://www.hyatt.com/destination-by-hyatt/en-US/rnodh-everline-resort-and-spa-lake-tahoe/faqs",
+       "https://www.ridebooker.com/transfers/rno/everline-resort-olympic-valley-ca/shuttle",
+       "https://northlaketahoeexpress.com/wp-content/uploads/2026/01/NLTE_Schedule_Rates_1.26.pdf",
+       "https://insideincline.com/blog/how-to-get-from-reno-tahoe-airport-to-incline-village-and-the-north-shore-without-a-rental-car",
+       "https://umbrellacharter.com/guides/nv/reno/charter-bus-cost/",
+       "https://partybusinreno.com/blog/rent-a-bus-to-lake-tahoe/",
+       "https://laketahoetraveltips.com/chain-controls-at-lake-tahoe-r1-r2-and-r3-explained/",
+       "https://deepvaluetravel.com/everline-resort-review/"
+      ]
+     }
+    },
+    {
+     "name": "Hyatt Regency Lake Tahoe Resort, Spa and Casino",
+     "area": "Incline Village, NV (North Shore, lakefront)",
+     "website": "https://www.hyatt.com/hyatt-regency/en-US/tvllt-hyatt-regency-lake-tahoe-resort-spa-and-casino",
+     "group_sales": {
+      "email": null,
+      "email_source": "No group-sales email found on an official page. Hyatt's meetings page uses a contact/RFP form. (A 2024 tour-operator sheet lists a leisure-sales contact, not groups.)",
+      "phone": "+1 775-832-1234 (main)",
+      "rfp_form_url": "https://www.hyatt.com/hyatt-regency/en-US/tvllt-hyatt-regency-lake-tahoe-resort-spa-and-casino/meetings"
+     },
+     "rooms_total": 422,
+     "meeting_space": "Cvent: 17,807 sq ft indoor across 15 rooms. Hyatt's own pages say 34,000-50,000+ sq ft including outdoor space. Regency Ballroom 7,326 sq ft (900 theater / 600 banquet); Lakeside Ballroom 5,813 sq ft; Spa Terrace Conference Center 4,777 sq ft.",
+     "est_nightly_rate": {
+      "low": 350,
+      "high": 700,
+      "basis": "Tripadvisor standard-room average range $296-1,038. Kayak lists March as this hotel's LOW season (summer is peak), with a weekend-night average around GBP 540 (about $680) and weeknights around GBP 219. Late-Feb weekend public rates are likely $350-700 before resort fee.",
+      "source": "https://www.kayak.co.uk/Incline-Village-Hotels-Hyatt-Regency-Lake-Tahoe-Resort-Spa-and-Casino.64666.ksp ; https://www.tripadvisor.com/Hotel_Review-g45956-d84627-Reviews-or30-Hyatt_Regency_Lake_Tahoe_Resort_Spa_And_Casino-Incline_Village_Lake_Tahoe_Nevada_Nev.html"
+     },
+     "travel_from_sfo": {
+      "airport": "RNO (Reno-Tahoe)",
+      "flight_hrs": 1.1,
+      "drive_hrs": 0.8,
+      "total_hrs": 2.4,
+      "notes": "About 36 mi via Mt. Rose Hwy (SR-431, 8,900 ft pass; chain controls in storms) or about 1h15 via I-80/SR-267 as a fallback. Shortest airport transfer of any Tahoe candidate."
+     },
+     "recognition": [
+      {
+       "name": "Conde Nast Traveler Readers' Choice 2025: Top 100 Resorts in the World",
+       "url": "https://www.tahoedailytribune.com/news/hyatt-regency-lake-tahoe-named-among-best-in-the-world-by-conde-nast-traveler/"
+      },
+      {
+       "name": "Conde Nast Traveler Readers' Choice 2025: Top 20 Resorts in the Mountain West",
+       "url": "https://www.yahoo.com/lifestyle/articles/top-20-resorts-mountain-west-060000881.html"
+      },
+      {
+       "name": "AAA Four Diamond 2025; U.S. News Best Hotels 2025",
+       "url": "https://travel.usnews.com/hotels/review-hyatt_regency_lake_tahoe_resort_spa_and_casino-incline_village-nevada-115559/"
+      }
+     ],
+     "activities": [
+      "Free shuttle (every 30 min) to Diamond Peak, a family-friendly ski area about 5 min away; on-site Diamond Peak sport shop for lessons and tickets",
+      "500 ft private lakefront beach and lakeside cottages; 20,000 sq ft spa; heated outdoor pool",
+      "Fire pits with s'mores, arcade, snowshoeing, sleigh rides and snowmobile tours (arranged)",
+      "Northstar and Palisades Tahoe within 30-50 min; small casino on site"
+     ],
+     "family_friendly": "Strong. Camp Hyatt kids' club (ages about 5-12, some sources say 3-12), arcade, pool, s'mores, and Diamond Peak's Child Ski & Ride Center minutes away. The casino is separate but present.",
+     "vibe": "A sprawling lakefront resort on 62 acres with a private beach and lakeside cottages, more 'grand lodge by the lake' than ski-in. It is the most conference-ready property on the North Shore, with recent Conde Nast reader recognition.",
+     "photo_url": null,
+     "concerns": [
+      "Beach, Lakeside Ballroom and cottages closed for construction through late 2027 (found in travel research), so the meeting-space figures above overstate what's usable.",
+      "Has a casino on site; some families or employees may not love that.",
+      "Not ski-in/ski-out; skiing is by shuttle (Diamond Peak is small; bigger mountains are 30-50 min away).",
+      "Built 1970 (renovated 2012 and since); some rooms are dated relative to newer properties.",
+      "No published group-sales email; RFP goes through Hyatt's form.",
+      "Room count varies by source (422 per Cvent breakdown in one listing, 374 in others)."
+     ],
+     "top_pick": false,
+     "sources": [
+      "https://www.cvent.com/venues/incline-village/resort/hyatt-regency-lake-tahoe-resort-spa-and-casino/venue-4d9056a3-8cbc-454b-b9b2-8e8a21338b1d",
+      "https://www.meetings-conventions.com/Meeting-Event-Venues/Incline-Village-NV/Convention-Hotel/Hyatt-Regency-Lake-Tahoe-Resort-Spa-p52926014",
+      "https://www.hyatt.com/hyatt-regency/en-US/tvllt-hyatt-regency-lake-tahoe-resort-spa-and-casino/meetings",
+      "https://ciaobambino.com/lake-tahoe-with-kids-review-hyatt-regency-lake-tahoe",
+      "https://www.voyagesgendron.com/wp-content/uploads/2024/01/HOTEL-INFORMATION-SHEET-AND-EXHIBIT-B_27DEC24.pdf",
+      "https://www.tahoedailytribune.com/news/hyatt-regency-lake-tahoe-named-among-best-in-the-world-by-conde-nast-traveler/",
+      "https://www.kayak.co.uk/Incline-Village-Hotels-Hyatt-Regency-Lake-Tahoe-Resort-Spa-and-Casino.64666.ksp"
+     ],
+     "transport": {
+      "airport": "RNO",
+      "drive_miles": 36,
+      "drive_mins": 50,
+      "drive_mins_bad_weather_or_traffic": 90,
+      "options": [
+       {
+        "mode": "Hotel shuttle",
+        "time_mins": null,
+        "cost_estimate": null,
+        "notes": "No hotel airport shuttle found; the free hotel shuttles are local (Incline Village and Diamond Peak)."
+       },
+       {
+        "mode": "Shared shuttle",
+        "time_mins": 75,
+        "cost_estimate": "North Lake Tahoe Express (Blue route): $85/person each way for 1-3, $65/person for 4+ (Oct 2026).",
+        "notes": "Departures from RNO about 10:30, 12:30, 15:30, 19:30; reserve 24-36 h ahead."
+       },
+       {
+        "mode": "Charter coach (whole group)",
+        "time_mins": null,
+        "cost_estimate": "About $1,600-3,000 per 56-seat coach per day (broker ranges $165-410/hr, 5-hr minimums), so roughly $3,200-6,000 for one coach doing a Friday arrival + Sunday departure run; 60-90 people needs 2 coaches or a coach + minibus. Add 10-20% driver gratuity.",
+        "notes": "Best fit for a group that arrives on 2-3 coordinated flights. Real example: two 56-seat coaches, Reno to Hyatt Regency Lake Tahoe, quoted $2,400/day total ($1,200 per bus). Coaches carry chains; storm closures still apply. Estimates are from broker sites, not quotes."
+       },
+       {
+        "mode": "Rideshare/taxi",
+        "time_mins": 55,
+        "cost_estimate": "About $56-80 UberX, $93-135 UberXL each way (fare estimators).",
+        "notes": "Surge likely on Friday evenings and in storms."
+       },
+       {
+        "mode": "Private car service",
+        "time_mins": 55,
+        "cost_estimate": null,
+        "notes": "Arrange via concierge; no published price found."
+       },
+       {
+        "mode": "Rental car",
+        "time_mins": 50,
+        "cost_estimate": "About $70-150/day for an AWD SUV at RNO in peak ski season (estimate), plus hotel parking.",
+        "notes": "Book AWD/4WD with M+S (snow-rated) tires: under Caltrans/NDOT R2 chain control, which is the most common level, only 4WD/AWD on snow tires can skip chains, and most rental agreements forbid fitting chains. R3 or a storm closure stops everyone. Fastest route is Mt. Rose Hwy (SR-431, 8,900 ft summit), which gets chain controls and occasional closures; fallback is I-80 to SR-267 via Truckee (about 75 min)."
+       }
+      ],
+      "getting_around": {
+       "car_needed": "Optional. Free hotel shuttles cover Incline Village and Diamond Peak; a car helps for Northstar/Palisades or South Shore trips.",
+       "walkable": "Incline Village shops and restaurants around the resort are a short walk; main tower, pool, spa and casino on site. The lakeside South Parcel (beach, Lakeside Ballroom, cottages) is closed for redevelopment through late 2027.",
+       "nearest_town": "Incline Village (hotel is in town)",
+       "distance_to_town": "In town",
+       "on_site_or_local_shuttle": "Free in-town shuttle about 10am-10pm (resort fee about $50/night); TART public bus stop at the property.",
+       "ski_or_activity_transport": "Free Diamond Peak shuttle every 30 min (about 5 min ride); Northstar about 25-30 min by car.",
+       "parking_per_night": "Self-park about $29/night; valet lot about $50/night"
+      },
+      "sources": [
+       "https://www.nerdwallet.com/travel/learn/hyatt-regency-lake-tahoe-review",
+       "https://www.virginatlantic.com/holidays/holiday-types/spa-holidays/hotels/hyatt-regency-lake-tahoe",
+       "https://ciaobambino.com/lake-tahoe-with-kids-review-hyatt-regency-lake-tahoe",
+       "https://teamblairtahoe.com/blog/hyatt-regency-lake-tahoe-redevelopment",
+       "https://www.tahoedailytribune.com/news/hyatt-regency-lake-tahoe-refreshes-guest-rooms-event-spaces-in-main-tower/",
+       "https://northlaketahoeexpress.com/wp-content/uploads/2026/01/NLTE_Schedule_Rates_1.26.pdf",
+       "https://ta.en.aboutlist.org/taxi-fare/g-kQAA",
+       "https://umbrellacharter.com/guides/nv/reno/charter-bus-cost/",
+       "https://partybusinreno.com/blog/rent-a-bus-to-lake-tahoe/",
+       "https://laketahoetraveltips.com/chain-controls-at-lake-tahoe-r1-r2-and-r3-explained/"
+      ]
+     }
+    },
+    {
+     "name": "The Ritz-Carlton, Lake Tahoe",
+     "area": "Northstar, Truckee, CA",
+     "website": "https://www.ritzcarlton.com/en/hotels/rnorz-the-ritz-carlton-lake-tahoe/",
+     "group_sales": {
+      "email": "RC-LakeTahoeleads@ritzcarlton.com",
+      "email_source": "https://www.ritzcarlton.com/en/hotels/rnorz-the-ritz-carlton-lake-tahoe/events/ (official Events page, Group Sales Coordinator)",
+      "phone": "530.562.3076 (group sales); 530-562-3000 (main)",
+      "rfp_form_url": "https://www.ritzcarlton.com/en/hotels-and-resorts/meetings-and-celebrations/meetings/rfp/?marshaCode=rnorz"
+     },
+     "rooms_total": 170,
+     "meeting_space": "About 14,459 sq ft indoor (official), plus about 15,000 sq ft outdoor. Ritz-Carlton Ballroom 6,600 sq ft (520 theater / 400 banquet); Pines Ballroom 3,002 sq ft.",
+     "est_nightly_rate": {
+      "low": 800,
+      "high": 1600,
+      "basis": "Peak ski season: a 2026-27 guide gives about $700-1,500 for Jan-Feb; NerdWallet reports $1,600+ for base rooms on peak weekends; Marriott.com listed about $1,245 incl. resort fee. Plus about $70/night resort fee and $60 valet.",
+      "source": "https://www.nerdwallet.com/travel/learn/ritz-carlton-lake-tahoe-review ; https://theboujist.com/articles/best-ski-hotels-lake-tahoe"
+     },
+     "travel_from_sfo": {
+      "airport": "RNO (Reno-Tahoe)",
+      "flight_hrs": 1.1,
+      "drive_hrs": 0.9,
+      "total_hrs": 2.5,
+      "notes": "About 45 mi via I-80 and SR-267."
+     },
+     "recognition": [
+      {
+       "name": "AAA Five Diamond (per SuiteSpot)",
+       "url": "https://suitespot.com/en-US/luxury-hotels/united-states/lake-tahoe"
+      },
+      {
+       "name": "Conde Nast Traveler 2025 Best Resorts list (per third-party list; not verified on cntraveler.com)",
+       "url": "https://joinpearl.co/lists/2025-conde-nast-best-resorts"
+      }
+     ],
+     "activities": [
+      "Mid-mountain ski-in/ski-out at Northstar; Northstar Village ice rink and kids' ski school",
+      "Spa, heated outdoor pool, fire pits, s'mores",
+      "Lake Club on the lake shore (seasonal)"
+     ],
+     "family_friendly": "Strong. Ritz Kids programming, mid-mountain access, and Northstar is one of Tahoe's most family-oriented ski areas.",
+     "vibe": "Mid-mountain luxury lodge with a fireside terrace and ski valet; the most polished ski-in experience at Tahoe.",
+     "photo_url": "https://marriott.scene7.com/is/image/marriotts7prod/rz-rnorz-enjoy-your-day-at-the-rit-11219:Wide-Hor?wid=2880&fit=constrain",
+     "concerns": [
+      "FAILS BUDGET: public peak-season rates are about 2-3x the $300-500 target. Included as a reference point only.",
+      "Bay Area weekend demand in ski season is very high; group space on Feb weekends may be scarce."
+     ],
+     "top_pick": false,
+     "sources": [
+      "https://www.ritzcarlton.com/en/hotels/rnorz-the-ritz-carlton-lake-tahoe/events/",
+      "https://www.cvent.com/venues/truckee/luxury-hotel/the-ritz-carlton-lake-tahoe/venue-2f66b0ab-fe4f-4722-af10-dfc17e1726ee",
+      "https://www.meeting-resources.com/the-ritz-carlton-lake-tahoe/",
+      "https://www.nerdwallet.com/travel/learn/ritz-carlton-lake-tahoe-review",
+      "https://tripswithtykes.com/a-review-of-the-ritz-carlton-lake-tahoe-in-winter/"
+     ],
+     "transport": {
+      "airport": "RNO",
+      "drive_miles": 45,
+      "drive_mins": 50,
+      "drive_mins_bad_weather_or_traffic": 110,
+      "options": [
+       {
+        "mode": "Hotel shuttle",
+        "time_mins": null,
+        "cost_estimate": null,
+        "notes": "Official site says the hotel does not provide (airport) shuttle service."
+       },
+       {
+        "mode": "Shared shuttle",
+        "time_mins": 80,
+        "cost_estimate": "North Lake Tahoe Express (Green route to Northstar): $85/person each way for 1-3, $65/person for 4+ (Oct 2026).",
+        "notes": "Green route has only two daily runs from RNO (about 10:30 and 15:15)."
+       },
+       {
+        "mode": "Charter coach (whole group)",
+        "time_mins": null,
+        "cost_estimate": "About $1,600-3,000 per 56-seat coach per day (broker ranges $165-410/hr, 5-hr minimums), so roughly $3,200-6,000 for one coach doing a Friday arrival + Sunday departure run; 60-90 people needs 2 coaches or a coach + minibus. Add 10-20% driver gratuity.",
+        "notes": "Best fit for a group that arrives on 2-3 coordinated flights. Real example: two 56-seat coaches, Reno to Hyatt Regency Lake Tahoe, quoted $2,400/day total ($1,200 per bus). Coaches carry chains; storm closures still apply. Estimates are from broker sites, not quotes."
+       },
+       {
+        "mode": "Rideshare/taxi",
+        "time_mins": 50,
+        "cost_estimate": "About $73-110 UberX each way (fare estimators to Northstar).",
+        "notes": null
+       },
+       {
+        "mode": "Private car service",
+        "time_mins": 50,
+        "cost_estimate": null,
+        "notes": "Arrange via concierge."
+       },
+       {
+        "mode": "Rental car",
+        "time_mins": 50,
+        "cost_estimate": "About $70-150/day for an AWD SUV at RNO in peak ski season (estimate), plus hotel parking.",
+        "notes": "Book AWD/4WD with M+S (snow-rated) tires: under Caltrans/NDOT R2 chain control, which is the most common level, only 4WD/AWD on snow tires can skip chains, and most rental agreements forbid fitting chains. R3 or a storm closure stops everyone. Route is I-80 over to Truckee, then SR-267."
+       }
+      ],
+      "getting_around": {
+       "car_needed": "No. Free gondola to Northstar Village, free shuttle to downtown Truckee, and free on-demand TART Connect.",
+       "walkable": "Mid-mountain: ski in/out; Northstar Village (ice rink, shops) by free gondola.",
+       "nearest_town": "Truckee",
+       "distance_to_town": "About 15-20 min",
+       "on_site_or_local_shuttle": "Highlands Gondola to Northstar Village; complimentary shuttle to downtown Truckee; TART Connect on demand (resort fee about $73-81/night).",
+       "ski_or_activity_transport": "Ski-in/ski-out at Northstar.",
+       "parking_per_night": "Valet only, $65/day (official)"
+      },
+      "sources": [
+       "https://www.ritzcarlton.com/en/hotels/rnorz-the-ritz-carlton-lake-tahoe/overview/",
+       "https://www.nerdwallet.com/travel/learn/ritz-carlton-lake-tahoe-review",
+       "https://www.hotwire.com/Lake-Tahoe-Hotels-The-Ritz-Carlton.h2758953.Hotel-Information",
+       "https://northlaketahoeexpress.com/wp-content/uploads/2026/01/NLTE_Schedule_Rates_1.26.pdf",
+       "https://umbrellacharter.com/guides/nv/reno/charter-bus-cost/",
+       "https://laketahoetraveltips.com/chain-controls-at-lake-tahoe-r1-r2-and-r3-explained/"
+      ]
+     }
+    }
+   ],
+   "flights": {
+    "airports": [
+     {
+      "code": "RNO",
+      "name": "Reno-Tahoe International Airport",
+      "airlines_nonstop_from_sfo": [
+       "United"
+      ],
+      "flight_time_hrs": 1.2,
+      "approx_daily_nonstops": "4-6",
+      "typical_fare_roundtrip": "$150-350 (fares advertised from $59 one way; peak ski weekends higher)",
+      "notes": "United-only route, mostly 76-seat Embraer 175s plus an A320, so 60-90 people will spread across 2-3 flights. Reno is the only practical air gateway; SMF (Sacramento) is too close to SFO to be worth flying."
+     }
+    ],
+    "group_tips": "Book through United's group desk (10+ travelers on one reservation) early. Aim the group at 2 departures (e.g. late morning and mid-afternoon Friday) so 1-2 charter coaches can meet each wave at RNO; return Sunday after lunch to beat I-80 traffic. Some families will drive instead: share the chain-control rules and suggest leaving Friday morning. Watch the forecast midweek; a storm can close Donner or Echo Summit for hours.",
+    "sources": [
+     "https://www.flightsfrom.com/SFO-RNO",
+     "https://www.kayak.com/flight-routes/San-Francisco-SFO/Reno-RNO",
+     "https://info.flightmapper.net/route/United_Airlines_UA_SFO_RNO",
+     "https://laketahoetraveltips.com/chain-controls-at-lake-tahoe-r1-r2-and-r3-explained/"
+    ]
+   }
+  },
+  {
+   "region": "Utah (Park City / Deer Valley, Little Cottonwood Canyon, Sundance, Salt Lake City, St. George)",
+   "weather": {
+    "late_feb": "Park City (town, about 7,000 ft): avg high about 33-42F, low about 9-17F; about 2.3-2.4 in precipitation, nearly all snow. On-mountain snowfall is much higher; Little Cottonwood (Snowbird/Alta) is among the snowiest places in the US.",
+    "early_mar": "Park City: high about 41-49F, low about 16-23F; about 2.3-2.8 in precipitation. St. George (for comparison): Feb high about 60F / low about 35F; Mar high about 70F / low about 41F; dry.",
+    "summary": "Colder and drier than Tahoe, with lighter powder snow and more sunny days between storms. Mountain-town figures vary a lot by source and elevation.",
+    "source": "https://wasatchroads.com/blog/weather-in-park-city-ut (citing U.S. Climate Data) ; https://www.plantmaps.com/en/clim/f/us/utah/park-city/climate-data ; https://www.extremeweatherwatch.com/cities/st-george"
+   },
+   "travel_summary": "SFO-SLC nonstop on Delta, United and Frontier, about 8-10 flights a day, 1h48-2h09 scheduled (Utah is one hour ahead of SF). SLC is one of the closest major airports to big ski resorts: about 15 min to downtown SLC, 35-45 min to Park City/Canyons Village/Deer Valley, about 45 min to Snowbird (longer on powder days), about 1 h to Sundance. That makes about 3-3.5 h from SFO departure to most hotels, comfortably inside 4 h. St. George FAILS: there is no SFO-SGU nonstop (connections via SLC/PHX/LAX, 3.5 h+ in the air alone), and flying to Las Vegas then driving about 2 h is about 4.25 h+.",
+   "experience_summary": "A powder-ski weekend with easy logistics: Park City's historic Main Street, Deer Valley's polish, Canyons Village's family-friendly base areas, or Snowbird's big-mountain terrain and aerial tram. Non-skiers can do the Utah Olympic Park (bobsled rides, museum, tubing), snowshoeing, sleigh dinners and spas. Kids' ski schools are first-rate everywhere. Sundance offers a quieter, artsy, Redford-founded canyon retreat. Downtown SLC is a cheaper, more urban fallback with ski day-trips.",
+   "risks": [
+    "Peak-season pricing in Park City/Deer Valley is steep: Kayak shows February as Park City's most expensive month, and Michelin-recognized properties run $800-2,000/night publicly.",
+    "Little Cottonwood Canyon (SR-210, the only road to Snowbird/Alta) has heavy powder-day traffic, avalanche-control closures and occasional 'interlodge' lockdowns: great for an adventure, bad for a fixed meeting schedule or late arrivals.",
+    "Time zone: Utah is one hour ahead; return flights on Sunday evening lose no time, but outbound Friday arrives an hour 'later'.",
+    "Altitude (7,000-8,000 ft at Park City, Snowbird and Deer Valley) can affect sleep and small children.",
+    "Early March is spring-break season for some schools; book early for either date."
+   ],
+   "hotels": [
+    {
+     "name": "The Cliff Lodge & Spa, Snowbird",
+     "area": "Snowbird (Little Cottonwood Canyon), UT",
+     "website": "https://www.snowbird.com/",
+     "group_sales": {
+      "email": "info@snowbird.com",
+      "email_source": "https://snowbird.com/group-sales-tools and https://snowbird.com/group-meetings/ (official pages list info@snowbird.com as the group contact). An older Snowbird groups page referenced groupsales@snowbird.com; not seen on the current site.",
+      "phone": "801-933-2222",
+      "rfp_form_url": "https://snowbird.com/groups-conferences/event-request/groups-rfp/"
+     },
+     "rooms_total": 500,
+     "meeting_space": "Snowbird resort-wide: 80,000 sq ft of function space, 40+ rooms, 550-600 rooms available for group blocks. Cliff Ballroom 7,800 sq ft (864 theater / 600 banquet); Golden Cliff 2,800 sq ft; The Summit at the top of the tram, 23,000 sq ft, up to 400 people (a striking dinner venue).",
+     "est_nightly_rate": {
+      "low": 400,
+      "high": 800,
+      "basis": "Tripadvisor standard-room ranges $223-843; reviewers report $450-700 in season; late-season about $375. February is peak.",
+      "source": "https://www.tripadvisor.com/Hotel_Review-g57128-d113393-Reviews-The_Cliff_Lodge-Snowbird_Utah.html ; https://slopelab.com/lodge-vs-cliff-lodge-snowbird/"
+     },
+     "travel_from_sfo": {
+      "airport": "SLC (Salt Lake City)",
+      "flight_hrs": 2.0,
+      "drive_hrs": 0.75,
+      "total_hrs": 3.25,
+      "notes": "About 31 mi. On powder mornings and Friday afternoons, Little Cottonwood traffic can add 1 h+, and avalanche-control closures can hold traffic below the canyon. Borderline on a stormy Friday."
+     },
+     "recognition": [],
+     "activities": [
+      "Ski-in/ski-out at Snowbird; aerial tram to Hidden Peak (sightseeing for non-skiers)",
+      "Snowbird Mountain School kids' lessons and programs; Alta next door",
+      "28,000 sq ft rooftop Cliff Spa with a rooftop pool; tubing, snowshoe tours, ice skating in season",
+      "Multiple restaurants including tram-top dining"
+     ],
+     "family_friendly": "Strong for ski families: kids' ski school, tram rides and plenty of room for groups. Very few off-mountain diversions in the canyon, though, so non-skiing kids have fewer options.",
+     "vibe": "A 1970s brutalist concrete lodge cut into a dramatic canyon, with an 11-story atrium and big-mountain views from every window. It has more personality than polish and is a true powder-skier's base.",
+     "photo_url": null,
+     "concerns": [
+      "Canyon access risk (road closures/interlodge) on storm days: build schedule slack.",
+      "No hotel-specific awards; design is iconic mid-century concrete rather than boutique.",
+      "Expert-leaning mountain; beginners have fewer runs than at Park City/Deer Valley.",
+      "Public weekend rates can exceed $500 in late Feb, but the scale (550-600 group rooms) gives negotiating room."
+     ],
+     "top_pick": true,
+     "sources": [
+      "https://snowbird.com/group-sales-tools",
+      "https://snowbird.com/group-meetings/",
+      "https://www.cvent.com/venues/snowbird/resort/snowbird/venue-5b34b4a0-0c67-4837-acf6-dc7eb6f322da",
+      "https://www.northstarmeetingsgroup.com/Meeting-Event-Venues/Snowbird-UT/Convention-Hotel/The-Cliff-Lodge-and-Spa-p52586615",
+      "https://www.tripadvisor.com/Hotel_Review-g57128-d113393-Reviews-The_Cliff_Lodge-Snowbird_Utah.html",
+      "https://slopelab.com/lodge-vs-cliff-lodge-snowbird/"
+     ],
+     "transport": {
+      "airport": "SLC",
+      "drive_miles": 31,
+      "drive_mins": 45,
+      "drive_mins_bad_weather_or_traffic": 120,
+      "options": [
+       {
+        "mode": "Hotel shuttle",
+        "time_mins": null,
+        "cost_estimate": null,
+        "notes": "No Snowbird-run airport shuttle found."
+       },
+       {
+        "mode": "Shared shuttle",
+        "time_mins": 60,
+        "cost_estimate": "About $41-65/person each way (Canyon Transportation listed $41; Alta Shuttle SmartShare $52 adult / $42 child). No confirmed 2026-27 Canyon price.",
+        "notes": "Canyon Transportation 801-255-1841; check whether 2026-27 shared pricing has moved to a per-reservation model like its Park City route."
+       },
+       {
+        "mode": "Charter coach (whole group)",
+        "time_mins": null,
+        "cost_estimate": "About $1,800-2,800 per 56-seat coach per day (published SLC ranges $1,350-3,800/day), so roughly $3,600-5,600 per coach for Friday + Sunday airport runs; 60-90 people needs 2 coaches or a coach + minibus. Add 10-20% gratuity; ski-season rates run high.",
+        "notes": "Estimates are from broker sites, not quotes. A coach also covers a group dinner outing or Olympic Park trip on Saturday."
+       },
+       {
+        "mode": "Rideshare/taxi",
+        "time_mins": 45,
+        "cost_estimate": "About $50-140 UberX each way (sources disagree); XL $120-280 with surge.",
+        "notes": "Drivers may refuse the canyon when the traction law is on."
+       },
+       {
+        "mode": "Private car service",
+        "time_mins": 45,
+        "cost_estimate": "From about $180 one way for an SUV (1-4 people).",
+        "notes": null
+       },
+       {
+        "mode": "Rental car",
+        "time_mins": 45,
+        "cost_estimate": "About $70-150/day for an AWD SUV at SLC in peak ski season (estimate), plus hotel parking.",
+        "notes": "Ask for AWD/4WD with M+S or 3PMSF tires. Most rental companies forbid chains, and UDOT enforces a traction law on canyon roads when signs are lit. SR-210 is the only road in; avalanche closures and 'interlodge' can trap or block traffic for hours. Free self-parking at the Cliff makes a car workable."
+       }
+      ],
+      "getting_around": {
+       "car_needed": "No. Everything is in the Snowbird village and connected by walkway; a car only matters for leaving the canyon.",
+       "walkable": "Snowbird Center, tram, lifts, restaurants and the other lodges via bridge/walkways; Alta is a free shuttle or ski away.",
+       "nearest_town": "Sandy / Cottonwood Heights (Salt Lake Valley)",
+       "distance_to_town": "About 25-30 min down the canyon (much longer on powder mornings)",
+       "on_site_or_local_shuttle": "UTA ski bus Route 994 plus new CS1/CS2 canyon routes (about every 30 min; $5/ride, free with Ikon) link Snowbird to the valley through Apr 11, 2027.",
+       "ski_or_activity_transport": "Ski-in/ski-out.",
+       "parking_per_night": "Self-park free for guests (third-party listings); valet about $20-30/day"
+      },
+      "sources": [
+       "https://www.expedia.com/Sandy-Hotels-The-Cliff-Lodge-And-Spa.h794334.Hotel-Information",
+       "https://www.thecliffclub.net/cliff-club-information/helpful-hints/",
+       "https://www.theavantski.com/resort/snowbird",
+       "https://snowbird-shuttle.com/smart-share-reservations/",
+       "https://www.naswa.org/committees/plan-your-travel-to-park-city",
+       "https://unchartedlens.com/routes/usa/salt-lake-city-airport-to-snowbird-ski-resort-transport-guide/",
+       "https://townlift.com/2026/12/uta-expands-ski-bus-service-in-cottonwood-canyons-with-added-trips-starting-sunday/",
+       "https://cottonwoodcanyons.udot.utah.gov/?p=25",
+       "https://www.alta.com/getting-here/rental-cars",
+       "https://www.northamericancharterbus.com/location/salt-lake-city/",
+       "https://saltlakecitypartybuscompany.com/blog/rent-a-bus-to-park-city/"
+      ]
+     }
+    },
+    {
+     "name": "Black Desert Resort",
+     "area": "Ivins (St. George / Greater Zion), UT",
+     "website": "https://www.blackdesertresort.com/",
+     "group_sales": {
+      "email": null,
+      "email_source": "No group-sales email published; the official site routes inquiries through RFP forms (the wedding page's email is obfuscated).",
+      "phone": "(435) 301-7400 (convention/meeting sales, per Greater Zion); 844-237-8824 (resort)",
+      "rfp_form_url": "https://www.blackdesertresort.com/gather/group-rfp"
+     },
+     "rooms_total": 791,
+     "meeting_space": "About 21,000 sq ft indoor (18 rooms) + 24,000 sq ft outdoor (45,000 total); largest room 10,980 sq ft; 3 ballrooms totaling 17,400 sq ft.",
+     "est_nightly_rate": {
+      "low": 250,
+      "high": 650,
+      "basis": "Tripadvisor standard-room ranges $262-633 (US pages); March 2026 snapshot from $427; a 2026 conference group block was $219 with the resort fee waived.",
+      "source": "https://www.tripadvisor.com/Hotel_Review-g57026-d27420748-Reviews-Black_Desert_Resort-Ivins_Utah.html ; https://napftds.org/event/2026-36th-annual-napftds-conference-black-desert-resort-ivins-utah/"
+     },
+     "travel_from_sfo": {
+      "airport": "LAS (Las Vegas) - no SFO-SGU nonstop exists",
+      "flight_hrs": 1.5,
+      "drive_hrs": 2.0,
+      "total_hrs": 4.25,
+      "notes": "FAILS the 4-hour rule. There is no nonstop SFO-St. George; one-stop itineraries via SLC/PHX/LAX take 3h37m+ in the air before the 20-min drive. Via Las Vegas: about 1.5 h flight, about 0.5-0.75 h to the rental-car center, then about 2 h (125 mi) on I-15."
+     },
+     "recognition": [
+      {
+       "name": "Conde Nast Traveler Readers' Choice 2026: No. 5 Resort in the Mountain West",
+       "url": "https://www.deseret.com/lifestyle/2026/10/06/conde-nast-traveler-best-resorts-mountain-west-sundance-black-desert/"
+      }
+     ],
+     "activities": [
+      "Tom Weiskopf-designed championship golf on black lava fields",
+      "Snow Canyon State Park and Zion National Park (about 1 h) for hiking; e-bikes, pickleball, pools, spa",
+      "Mild Feb/Mar weather (about 60-70F highs) suits outdoor activities"
+     ],
+     "family_friendly": "Good. Pools, outdoor adventures and national parks nearby. Not a snow experience.",
+     "vibe": "A sleek, new (2024) desert resort set among red rock and black lava, with lots of natural light in the event space. It is design-forward and awarded, but it is a different trip (desert, not ski).",
+     "photo_url": "https://admin.blackdesertresort.com/sites/default/files/2025-05/BDU-Venue-Onyx-3.jpg",
+     "concerns": [
+      "FAILS 4-hour travel rule (no nonstop from SFO; about 4.25 h+ via Las Vegas).",
+      "Resort is still building out (up to 1,100 more units by 2027); possible construction."
+     ],
+     "top_pick": false,
+     "sources": [
+      "https://www.blackdesertresort.com/gather/meetings",
+      "https://teneohg.com/member-hotel/black-desert-resort/",
+      "https://www.cvent.com/venues/ivins/resort/black-desert-resort/venue-46d07b39-37dd-4ed9-b513-a4c8f3f66295",
+      "https://greaterzion.com/venues/black-desert-resort/",
+      "https://www.google.com/travel/flights/flights-from-san-francisco-to-st-george.html?gl=US&hl=en-US",
+      "https://www.kayak.com/flight-routes/San-Francisco-SFO/Saint-George-SGU",
+      "https://www.deseret.com/lifestyle/2026/10/06/conde-nast-traveler-best-resorts-mountain-west-sundance-black-desert/"
+     ],
+     "transport": {
+      "airport": "LAS",
+      "drive_miles": 130,
+      "drive_mins": 120,
+      "drive_mins_bad_weather_or_traffic": 150,
+      "options": [
+       {
+        "mode": "Hotel shuttle",
+        "time_mins": null,
+        "cost_estimate": null,
+        "notes": "No hotel airport shuttle found."
+       },
+       {
+        "mode": "Shared shuttle",
+        "time_mins": 160,
+        "cost_estimate": "Salt Lake Express LAS-St. George from about $29 adult one way (about 2h20); St. George Shuttle about $35-50.",
+        "notes": "Drops in St. George, about 15 min short of Ivins, so a taxi/rideshare is needed for the last leg. Total about 3-5 h."
+       },
+       {
+        "mode": "Charter coach (whole group)",
+        "time_mins": 120,
+        "cost_estimate": null,
+        "notes": "Las Vegas has many coach operators, but no specific LAS-Ivins price found; expect a full day's charter per direction."
+       },
+       {
+        "mode": "Rideshare/taxi",
+        "time_mins": 120,
+        "cost_estimate": "Private van about $300 one way (Color Country Cab, St. George-LAS).",
+        "notes": null
+       },
+       {
+        "mode": "Private car service",
+        "time_mins": 120,
+        "cost_estimate": null,
+        "notes": null
+       },
+       {
+        "mode": "Rental car",
+        "time_mins": 120,
+        "cost_estimate": "About $50-100/day at LAS (estimate).",
+        "notes": "I-15 through the Virgin River Gorge; snow and chains are rarely an issue."
+       }
+      ],
+      "getting_around": {
+       "car_needed": "Yes. Zion, Snow Canyon and St. George all need a car or tour transport.",
+       "walkable": "Resort grounds, golf, pools, restaurants.",
+       "nearest_town": "Ivins / St. George",
+       "distance_to_town": "About 15 min to St. George",
+       "on_site_or_local_shuttle": null,
+       "ski_or_activity_transport": "Snow Canyon State Park next door; Zion about 1 h.",
+       "parking_per_night": null
+      },
+      "sources": [
+       "https://saltlakeexpress.com/shuttle/las-vegas-to-saint-george/",
+       "https://www.rome2rio.com/s/Las-Vegas-Airport-LAS/Ivins",
+       "https://www.colorcountrycabs.com/"
+      ]
+     }
+    }
+   ],
+   "flights": {
+    "airports": [
+     {
+      "code": "SLC",
+      "name": "Salt Lake City International Airport",
+      "airlines_nonstop_from_sfo": [
+       "Delta",
+       "United",
+       "Frontier"
+      ],
+      "flight_time_hrs": 2.0,
+      "approx_daily_nonstops": "8-10",
+      "typical_fare_roundtrip": "$200-400 (fares advertised from $126; Frontier cheapest base fares)",
+      "notes": "SLC is a Delta hub, so lots of mainline capacity; Utah is one hour ahead of SF."
+     },
+     {
+      "code": "LAS",
+      "name": "Harry Reid International Airport (Las Vegas)",
+      "airlines_nonstop_from_sfo": [
+       "United",
+       "Southwest",
+       "Alaska",
+       "Frontier"
+      ],
+      "flight_time_hrs": 1.6,
+      "approx_daily_nonstops": "15-18",
+      "typical_fare_roundtrip": "$130-350 (Frontier from about $68)",
+      "notes": "Only relevant for St. George / Black Desert, which is about 2 h further by road; fails the 4-hour rule."
+     },
+     {
+      "code": "SGU",
+      "name": "St. George Regional Airport",
+      "airlines_nonstop_from_sfo": [],
+      "flight_time_hrs": null,
+      "approx_daily_nonstops": "0",
+      "typical_fare_roundtrip": "About $270+ (one-stop only)",
+      "notes": "No nonstop from SFO; connections via SLC, PHX or LAX take 3h37m+."
+     }
+    ],
+    "group_tips": "Use the Delta and United group desks for 10+ travelers; with 8-10 daily nonstops the group can fly in 2 waves. A charter coach meeting each wave at SLC is simplest; Park City is 35-45 min on plowed interstate, so families who rent cars face far less winter-driving risk than at Tahoe, except up Little Cottonwood Canyon (Snowbird), where traction rules and closures apply.",
+    "sources": [
+     "https://www.flightsfrom.com/SFO-SLC",
+     "https://www.kayak.com/flight-routes/San-Francisco-SFO/Salt-Lake-City-SLC",
+     "https://www.google.com/travel/flights/flights-from-san-francisco-to-las-vegas.html?gl=US&hl=en-US",
+     "https://www.kayak.com/flight-routes/San-Francisco-SFO/Saint-George-SGU",
+     "https://cottonwoodcanyons.udot.utah.gov/?p=25"
+    ]
+   }
+  }
+ ]
+}

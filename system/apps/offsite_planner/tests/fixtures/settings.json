@@ -1,0 +1,191 @@
+{
+ "organization": "Example Co",
+ "event_title": "Offsite 2027",
+ "option1": {
+  "start": "2027-02-26",
+  "end": "2027-02-28"
+ },
+ "option2": {
+  "start": "2027-03-05",
+  "end": "2027-03-07"
+ },
+ "rooms": 41,
+ "replies_due": "2026-12-11",
+ "target_rate": {
+  "low": 300,
+  "high": 500
+ },
+ "home_airport": "SFO",
+ "max_travel_hours": 4,
+ "organizer_name": "Alex Planner",
+ "destinations": [
+  {
+   "name": "San Diego",
+   "match": "San Diego",
+   "fit": "good",
+   "fit_label": "Fits",
+   "verdict": "Easiest trip and best value. Mild and sunny, but not beach-swimming weather.",
+   "watch": "Resort fees and parking add about $90-110 per room per night at most resorts.",
+   "feel": "Beach town, theme parks",
+   "weather": "Mid 60s by day, low 50s at night. Ocean about 59F. A rainy day is possible.",
+   "weekend": [
+    {
+     "day": "Fri",
+     "text": "Land at San Diego by mid-afternoon, 15 minutes to the hotel. Bonfire and s'mores on the beach."
+    },
+    {
+     "day": "Sat",
+     "text": "Team sessions in the morning. Afternoon: kids at the Zoo or SeaWorld, adults kayak the bay or bike the boardwalk. Group dinner in Little Italy."
+    },
+    {
+     "day": "Sun",
+     "text": "Tide pools at La Jolla or a long brunch, then a short flight home."
+    }
+   ]
+  },
+  {
+   "name": "Palm Springs",
+   "match": "Palm Springs",
+   "fit": "good",
+   "fit_label": "Fits (Feb 26-28 only)",
+   "verdict": "Near-guaranteed sun and pool time. Go Feb 26-28: Mar 5-7 collides with the Indian Wells tennis tournament.",
+   "watch": "Most design hotels publish $550-1,300 a night in peak season; only a few land in budget.",
+   "feel": "Desert modern, pools",
+   "weather": "Mid 70s to low 80s by day, about 50F at night. Dry and sunny.",
+   "weekend": [
+    {
+     "day": "Fri",
+     "text": "Under two hours from SFO. Poolside welcome drinks with the mountains at sunset."
+    },
+    {
+     "day": "Sat",
+     "text": "Sessions in the morning. Afternoon: Aerial Tramway up to the snowy pines, an Indian Canyons hike, or the water park for kids. Dinner outdoors under heaters."
+    },
+    {
+     "day": "Sun",
+     "text": "Midcentury architecture tour or brunch, then fly home."
+    }
+   ]
+  },
+  {
+   "name": "Lake Tahoe",
+   "match": "Lake Tahoe",
+   "fit": "",
+   "fit_label": "Fits, needs a discount",
+   "verdict": "The classic ski weekend. Ski-season prices, and storms can slow the drive from Reno.",
+   "watch": "Resort fees are extra: Everline's $55 a night cannot be waived.",
+   "feel": "Ski lodge, snow",
+   "weather": "Highs in the 40s, nights in the teens and 20s. Peak snow season.",
+   "weekend": [
+    {
+     "day": "Fri",
+     "text": "Fly to Reno, about an hour's drive into the mountains. Fire pits and hot tubs."
+    },
+    {
+     "day": "Sat",
+     "text": "First chair for skiers while kids join ski school. Team sessions in the afternoon, then a group dinner."
+    },
+    {
+     "day": "Sun",
+     "text": "Sledding, snowshoeing or ice skating, then back down to Reno."
+    }
+   ]
+  },
+  {
+   "name": "Scottsdale / Phoenix",
+   "match": "Scottsdale",
+   "fit": "",
+   "fit_label": "Borderline on travel",
+   "verdict": "The best weather of the year and spring training baseball. Peak-season prices.",
+   "watch": "Peak season with spring training: high prices, and close to 4 hours door to door.",
+   "feel": "Desert resort, golf, baseball",
+   "weather": "Low to mid 70s by day, about 50F at night. Almost no rain.",
+   "weekend": [
+    {
+     "day": "Fri",
+     "text": "Two-hour flight, 20 minutes to Old Town Scottsdale. Dinner on a patio."
+    },
+    {
+     "day": "Sat",
+     "text": "Sunrise hike up Camelback, team sessions, then a spring training game together in the afternoon."
+    },
+    {
+     "day": "Sun",
+     "text": "Pool morning for the kids, then fly home."
+    }
+   ]
+  },
+  {
+   "name": "Utah",
+   "match": "Utah",
+   "fit": "",
+   "fit_label": "Borderline on travel",
+   "verdict": "Big-mountain powder skiing with easy flights. The longest trip of the ski options.",
+   "watch": "The canyon roads jam or close on powder days; peak ski prices.",
+   "feel": "Powder skiing, mountain town",
+   "weather": "Highs in the 30s and 40s, nights in the teens. Snow likely.",
+   "weekend": [
+    {
+     "day": "Fri",
+     "text": "Fly to Salt Lake City, about 40 minutes to Park City. Dinner on Main Street."
+    },
+    {
+     "day": "Sat",
+     "text": "Skiing, or bobsled rides and tubing at Utah Olympic Park for non-skiers. Team sessions, then a sleigh-ride dinner."
+    },
+    {
+     "day": "Sun",
+     "text": "A morning on the mountain, then fly home."
+    }
+   ]
+  },
+  {
+   "name": "Sedona",
+   "match": "Sedona",
+   "fit": "out",
+   "fit_label": "Over 4 hours",
+   "verdict": "Red rocks, hiking and stargazing, but it is a 5-hour-plus trip. Not recommended.",
+   "watch": "March is its wettest month, and nights are near freezing.",
+   "feel": "Red rocks, hiking",
+   "weather": "Low 60s by day, near freezing at night. March is its wettest month.",
+   "weekend": [
+    {
+     "day": "Fri",
+     "text": "Fly to Phoenix, then a two-hour drive north. Stargazing after dinner."
+    },
+    {
+     "day": "Sat",
+     "text": "Red-rock hike or a jeep tour, team sessions, fire-pit dinner."
+    },
+    {
+     "day": "Sun",
+     "text": "Slide Rock or uptown Sedona, then the drive back to Phoenix."
+    }
+   ]
+  },
+  {
+   "name": "Montana / Wyoming",
+   "match": "Montana",
+   "fit": "",
+   "fit_label": "Fits, check ski-season prices",
+   "verdict": "A winter ranch weekend: hot springs, sleigh rides and big open country. Few ranches are open in winter, so the choice is small.",
+   "watch": "Only one nonstop a day from SFO; group flights must be booked early.",
+   "feel": "Ranch lodge, hot springs, snow",
+   "weather": "Highs in the 30s to about 40F, nights in the single digits to teens. Snow on the ground; Jackson is colder and snowier.",
+   "weekend": [
+    {
+     "day": "Fri",
+     "text": "Fly to Bozeman or Jackson Hole, a short drive to the lodge. Dinner by the fire."
+    },
+    {
+     "day": "Sat",
+     "text": "Team sessions in the morning. Afternoon: dog sledding, snowshoeing, a sleigh ride or a Yellowstone wildlife tour; kids sled and swim in the hot springs."
+    },
+    {
+     "day": "Sun",
+     "text": "Hot springs soak or a slow breakfast, then fly home."
+    }
+   ]
+  }
+ ]
+}

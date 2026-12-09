@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en" class="look-sunseeker">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Settings</title>
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/sunseeker.css">
+</head>
+<body data-page="settings">
+<header class="topbar">
+  <span data-trip="brand"></span>
+  <span class="center" data-trip="status"></span>
+  <nav class="views">
+    <a href="/">Tracker</a>
+    <a href="/overview">Location overview</a>
+    <a href="/summary">In brief</a>
+    <a class="on" href="/settings">Settings</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Trip <em>settings</em></h1>
+</section>
+
+<p class="error" id="error" hidden></p>
+
+<form id="settings-form" class="settings">
+  <h3 class="band-label">The trip</h3>
+  <div class="fields settings-fields">
+    <label>Organization<input name="organization" placeholder="Your company"></label>
+    <label>Trip name<input name="event_title" placeholder="Offsite 2027"></label>
+    <label>Option 1: first day<input type="date" name="option1.start"></label>
+    <label>Option 1: last day<input type="date" name="option1.end"></label>
+    <label>Option 2: first day <span class="hint-inline">(optional)</span><input type="date" name="option2.start"></label>
+    <label>Option 2: last day<input type="date" name="option2.end"></label>
+    <label>Rooms needed each night<input type="number" min="0" name="rooms"></label>
+    <label>Hotel replies due<input type="date" name="replies_due"></label>
+    <label>Target rate per night, low ($)<input type="number" min="0" name="target_rate.low"></label>
+    <label>Target rate per night, high ($)<input type="number" min="0" name="target_rate.high"></label>
+    <label>Home airport<input name="home_airport" placeholder="SFO"></label>
+    <label>Longest trip that fits (hours, door to door)<input type="number" min="0" step="0.5" name="max_travel_hours"></label>
+    <label class="full">Your name (signs the hotel email)<input name="organizer_name"></label>
+  </div>
+
+  <h3 class="band-label">Destinations <span class="est-basis">in the order the pages show them</span></h3>
+  <p class="hint settings-hint">Each destination groups the hotels your agent researched for it. "Research name starts with" ties it to the research: a region whose name begins with those words is shown under this destination. The rest is your own write-up for the overview and In brief pages.</p>
+  <div id="destinations"></div>
+  <div class="actions settings-actions"><button type="button" class="ghost" id="add-destination">Add a destination</button></div>
+
+  <div class="actions settings-save"><button type="submit" id="save-settings">Save settings</button><span class="hmeta" id="saved-note"></span></div>
+</form>
+
+<footer class="foot"><span data-trip="footer"></span></footer>
+
+<script src="/assets/trip.js"></script>
+<script src="/assets/totals.js"></script>
+<script src="/assets/settings.js"></script>
+<!--SHELL-->
+</body>
+</html>

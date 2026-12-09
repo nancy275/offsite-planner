@@ -1,0 +1,59 @@
+/* Location overview: builds on style.css. */
+.draft { margin: 0; padding: 10px 16px; border-bottom: var(--rule); color: var(--ink); background: var(--sky); }
+.band-label { font-weight: 400; color: var(--red); margin: 0; padding: 14px 16px; border-bottom: var(--rule); font-size: 12px; }
+table.compare { width: 100%; border-collapse: collapse; }
+.compare th { text-align: left; font-weight: 400; color: var(--red); padding: 10px 16px; border-bottom: var(--rule); }
+.compare td { padding: 14px 16px; border-bottom: var(--rule); vertical-align: top; }
+.compare td:first-child a { font-family: var(--serif); font-size: 28px; line-height: 1; text-transform: none; text-decoration: none; }
+.compare td:first-child a:hover { text-decoration: underline; }
+.fit { display: inline-block; padding: 2px 7px; border: 1px solid var(--red); color: var(--red); white-space: nowrap; }
+.fit.good { background: var(--red); color: var(--cream); }
+.fit:not(.good):not(.out) { background: var(--lilac); border-color: var(--lilac); color: var(--ink); }
+.fit.out { text-decoration: line-through; border-color: transparent; }
+
+.dest { border-bottom: var(--rule); }
+.dest-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; padding: 40px 16px 18px; border-bottom: var(--rule); flex-wrap: wrap; }
+.dest-head h2 { font-size: clamp(56px, 8vw, 104px); line-height: .9; }
+.dest-head .verdict { max-width: 420px; text-align: right; color: var(--red); }
+.dest-body { display: grid; grid-template-columns: 1.3fr 1fr; }
+.dest-body > div { padding: 18px 16px; }
+.dest-body > div + div { border-left: var(--rule); }
+.dest-body p { text-transform: none; margin: 0 0 12px; font-size: 13px; }
+.dest-body h4 { font-weight: 400; color: var(--red); margin: 18px 0 8px; font-size: 12px; }
+.dest-body h4:first-child { margin-top: 0; }
+.weekend { list-style: none; margin: 0; padding: 0; }
+.weekend li { display: grid; grid-template-columns: 54px 1fr; gap: 10px; padding: 8px 0; border-top: var(--rule); text-transform: none; font-size: 13px; }
+.weekend li b { color: var(--red); font-weight: 400; text-transform: uppercase; font-size: 12px; }
+.facts { margin: 0; }
+.facts div { padding: 8px 0; border-top: var(--rule); }
+.facts dt { color: var(--red); }
+.facts dd { margin: 3px 0 0; text-transform: none; font-size: 13px; }
+.risks { margin: 0; padding-left: 16px; text-transform: none; font-size: 13px; }
+.risks li { margin: 4px 0; }
+
+.picks { display: grid; grid-template-columns: repeat(3, 1fr); border-top: var(--rule); }
+.pick { padding: 16px; display: flex; flex-direction: column; gap: 8px; }
+.pick + .pick { border-left: var(--rule); }
+.photo { aspect-ratio: 4 / 3; background: var(--sky); overflow: hidden; display: flex; align-items: flex-end; }
+.photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.photo span { font-family: var(--serif); color: var(--ink); font-size: 30px; padding: 12px; text-transform: none; line-height: 1; }
+.pick .hname { font-size: 26px; }
+.quote-line { border: 1px solid var(--red); padding: 6px 8px; color: var(--red); }
+.quote-line.in { background: var(--gold); border-color: var(--gold); color: var(--ink); }
+.more { display: block; padding: 12px 16px; border-top: var(--rule); text-decoration: none; }
+.more:hover { text-decoration: underline; }
+
+/* On a phone (either way round) the comparison table scrolls sideways inside its own band, not the whole page. */
+@media (max-width: 500px) and (max-height: 1000px), (max-height: 500px) and (max-width: 1000px) {
+  .glance { overflow-x: auto; }
+  table.compare { min-width: 560px; }
+}
+
+@media (max-width: 900px) {
+  .dest-body { grid-template-columns: 1fr; }
+  .dest-body > div + div { border-left: 0; border-top: var(--rule); }
+  .picks { grid-template-columns: 1fr; }
+  .pick + .pick { border-left: 0; border-top: var(--rule); }
+  .compare th:nth-child(5), .compare td:nth-child(5) { display: none; }
+  .dest-head .verdict { text-align: left; }
+}

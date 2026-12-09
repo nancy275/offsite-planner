@@ -1,0 +1,161 @@
+/* The app's look: warm ivory, burnt orange and olive blocks, a classic serif in spaced capitals
+   with italic accents, a clean sans for reading, and thin solid hairlines. Both pages carry html.look-sunseeker. */
+@font-face { font-family: "Sun Serif"; src: url("/assets/lora.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Sun Serif"; src: url("/assets/lora-italic.woff2") format("woff2"); font-style: italic; font-display: swap; }
+@font-face { font-family: "Sun Sans"; src: url("/assets/poppins.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Sun Sans"; src: url("/assets/poppins-medium.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+
+html.look-sunseeker {
+  --cream: #fcf8e8;
+  --red: #d9622b;          /* burnt orange */
+  --olive: #66763f;
+  --ink: #1b1a17;
+  --rule: 1px solid rgba(27, 26, 23, .16);
+  --serif: "Sun Serif", Georgia, serif;
+  --mono: "Sun Sans", ui-sans-serif, system-ui, sans-serif;
+  --sky: #e9e2c9;          /* soft sand, standing in for the studio accents */
+  --lilac: #f0d2bf;
+  --gold: #66763f;
+}
+html.look-sunseeker body { text-transform: none; font-size: 13px; line-height: 1.55; color: var(--ink); }
+
+/* Small corner labels, as on the template's slides */
+html.look-sunseeker .topbar,
+html.look-sunseeker .hotels th, html.look-sunseeker .compare th,
+html.look-sunseeker .band-label, html.look-sunseeker .foot,
+html.look-sunseeker .panel h3, html.look-sunseeker .dest-body h4,
+html.look-sunseeker .facts dt, html.look-sunseeker .count,
+html.look-sunseeker .pill, html.look-sunseeker .fit, html.look-sunseeker .flag,
+html.look-sunseeker button, html.look-sunseeker .chip, html.look-sunseeker select#status-filter {
+  font-family: var(--mono); font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase;
+}
+html.look-sunseeker .topbar { color: var(--ink); border-bottom: 0; padding: 26px 32px; }
+html.look-sunseeker .views a { color: var(--ink); }
+html.look-sunseeker .views a, html.look-sunseeker .views button { white-space: nowrap; }
+html.look-sunseeker .views a.on { color: var(--red); text-decoration: none; }
+html.look-sunseeker button.link { color: var(--ink); }
+
+/* The hero is a full orange slide with the title in spaced serif capitals */
+html.look-sunseeker .hero { background: var(--red); border-bottom: 0; padding: 72px 32px 34px; margin: 0 16px; }
+html.look-sunseeker h1 { color: var(--cream); text-transform: uppercase; letter-spacing: .14em; font-size: clamp(40px, 7vw, 96px); line-height: 1; }
+html.look-sunseeker h1 em { text-transform: lowercase; letter-spacing: .02em; }
+html.look-sunseeker .counts { color: var(--ink); }
+html.look-sunseeker .count b { font-weight: 500; }
+html.look-sunseeker h2 { color: var(--ink); }
+
+/* Controls */
+html.look-sunseeker button { background: var(--ink); border-color: var(--ink); color: var(--cream); padding: 10px 18px; }
+html.look-sunseeker button:hover { background: var(--red); border-color: var(--red); }
+html.look-sunseeker button.ghost { background: transparent; color: var(--ink); border-color: var(--ink); }
+html.look-sunseeker button.ghost:hover { background: var(--ink); color: var(--cream); }
+html.look-sunseeker button.link { background: none; border: 0; padding: 0; }
+html.look-sunseeker button.link:hover { color: var(--red); text-decoration: none; }
+html.look-sunseeker select, html.look-sunseeker input { border-bottom: 1px solid var(--ink); color: var(--ink); }
+html.look-sunseeker textarea { border: 1px solid rgba(27, 26, 23, .3); }
+html.look-sunseeker .filters { padding: 22px 32px 14px; border-bottom: 0; }
+html.look-sunseeker .chip { color: var(--ink); background: transparent; border-color: transparent; padding: 6px 4px; margin-right: 10px; }
+html.look-sunseeker .chip.on { background: transparent; color: var(--red); border-color: transparent; border-bottom: 1px solid var(--red); }
+html.look-sunseeker .chip:not(.on):hover { background: transparent; border-color: transparent; color: var(--red); }
+html.look-sunseeker select#status-filter { border: 0; border-bottom: 1px solid var(--ink); color: var(--ink); }
+
+/* Table: hairlines, serif names, orange region names */
+html.look-sunseeker .layout { padding: 0 16px; }
+html.look-sunseeker .hotels th { color: var(--ink); border-bottom: 1px solid var(--ink); padding: 10px 16px; }
+html.look-sunseeker .hotels tr.region-head td { font-size: 30px; text-transform: uppercase; letter-spacing: .12em; color: var(--red); padding: 44px 16px 14px; border-bottom: 1px solid var(--ink); }
+html.look-sunseeker .flight-line { font-family: var(--mono); text-transform: none; letter-spacing: 0; color: var(--ink); font-size: 12px; }
+html.look-sunseeker .flight-more summary, html.look-sunseeker .about summary { color: var(--olive); text-decoration: none; font-family: var(--mono); font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; }
+html.look-sunseeker .hname { color: var(--ink); font-size: 22px; }
+html.look-sunseeker .hmeta { opacity: .7; font-size: 12px; }
+html.look-sunseeker .hotels tr.hotel:hover td { background: rgba(217, 98, 43, .06); }
+html.look-sunseeker .hotels tr.hotel.selected td { background: rgba(217, 98, 43, .10); }
+html.look-sunseeker .hotels tr.hotel.selected td:first-child { box-shadow: inset 5px 0 0 var(--red); }
+html.look-sunseeker .hotels tr.hotel.selected .hname { color: var(--red); }
+html.look-sunseeker .viewing { display: inline-block; background: var(--red); color: var(--cream); padding: 9px 12px; font-family: var(--mono); font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; white-space: nowrap; }
+@keyframes offsite-row-flash { from { background: rgba(217, 98, 43, .35); } to { background: transparent; } }
+html.look-sunseeker .hotels tr.hotel.flash:not(.selected) td { animation: offsite-row-flash 1.6s ease-out; }
+html.look-sunseeker .flag { color: var(--red); padding: 0; background: none; }
+html.look-sunseeker .flag.top { color: var(--cream); background: var(--olive); padding: 1px 7px; }
+/* Top picks get a quiet olive rule down the left and a faint wash; the open hotel's orange marker still wins. */
+html.look-sunseeker .hotels tr.hotel.top-pick:not(.selected) td { background: rgba(102, 118, 63, .06); }
+html.look-sunseeker .hotels tr.hotel.top-pick:not(.selected) td:first-child { box-shadow: inset 3px 0 0 var(--olive); }
+html.look-sunseeker .flag.soft { color: var(--red); background: none; }
+html.look-sunseeker .flag.warn { text-decoration: none; color: var(--ink); opacity: .6; }
+
+/* Status labels */
+html.look-sunseeker .pill { border: 1px solid var(--ink); color: var(--ink); background: transparent; padding: 3px 8px; }
+html.look-sunseeker .pill.not_sent { border-color: rgba(27, 26, 23, .3); color: rgba(27, 26, 23, .6); border-style: solid; }
+html.look-sunseeker .pill.sent { border-color: var(--red); color: var(--red); background: transparent; }
+html.look-sunseeker .pill.replied { background: var(--olive); border-color: var(--olive); color: var(--cream); }
+html.look-sunseeker .pill.follow_up { background: var(--red); border-color: var(--red); color: var(--cream); }
+
+/* Side panel */
+html.look-sunseeker .panel { border-left: 1px solid var(--ink); background: var(--cream); }
+html.look-sunseeker .panel h2 { font-size: 30px; text-transform: uppercase; letter-spacing: .08em; }
+html.look-sunseeker .panel h3 { color: var(--red); border-top: 1px solid var(--ink); }
+html.look-sunseeker .email-preview { border: 1px solid rgba(27, 26, 23, .2); background: #fffdf3; }
+html.look-sunseeker .fields label, html.look-sunseeker .around b, html.look-sunseeker .transport th, html.look-sunseeker .transport td b, html.look-sunseeker .history li span { color: var(--olive); }
+html.look-sunseeker .fields b { color: var(--ink); text-decoration: none; font-family: var(--serif); font-size: 16px; }
+html.look-sunseeker .error { background: var(--red); }
+html.look-sunseeker a { color: var(--red); }
+html.look-sunseeker .setup-note a { color: var(--cream); text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+
+/* The bar across the top of an open hotel: back to the list, position, previous and next */
+html.look-sunseeker .panel-nav { position: sticky; top: -20px; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin: -20px -18px 16px; padding: 14px 18px 12px; background: var(--cream); border-bottom: 1px solid var(--ink); }
+html.look-sunseeker .panel-nav .close { float: none; position: static; background: var(--ink); color: var(--cream); border-color: var(--ink); }
+html.look-sunseeker .panel-nav .close:hover { background: var(--red); border-color: var(--red); }
+html.look-sunseeker .panel-pos { font-family: var(--mono); font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--olive); }
+html.look-sunseeker .panel-step { display: flex; gap: 6px; }
+html.look-sunseeker .panel-step button:disabled { opacity: .35; cursor: default; background: transparent; color: var(--ink); }
+html.look-sunseeker .panel h2 { margin-right: 0; }
+
+/* Point of contact, near the top of an open hotel */
+html.look-sunseeker .contact-card { margin: 14px 0 4px; padding: 0 14px 12px; background: rgba(102, 118, 63, .08); border-left: 3px solid var(--olive); }
+html.look-sunseeker .contact-card h3 { border-top: 0; margin: 0 0 6px; padding-top: 12px; }
+html.look-sunseeker .contact-name { font-family: var(--serif); font-size: 20px; }
+html.look-sunseeker .contact-lines { margin-top: 6px; line-height: 1.7; }
+
+/* What someone the workspace is shared with sees */
+html.look-sunseeker .read-only-note { margin: 16px 16px 0; padding: 12px 32px; background: var(--olive); color: var(--cream); }
+html.look-sunseeker .read-only-reply .pill { margin-right: 4px; }
+
+/* Overview */
+html.look-sunseeker .draft { background: var(--olive); color: var(--cream); margin: 16px 16px 0; padding: 12px 32px; border: 0; }
+html.look-sunseeker .glance { margin: 0 16px; }
+html.look-sunseeker .band-label { color: var(--red); border-bottom: 1px solid var(--ink); padding: 40px 16px 12px; }
+html.look-sunseeker .compare th { color: var(--ink); }
+html.look-sunseeker .compare td:first-child a { color: var(--ink); text-transform: uppercase; letter-spacing: .08em; font-size: 20px; }
+html.look-sunseeker .fit { border-color: var(--ink); color: var(--ink); background: transparent; }
+html.look-sunseeker .fit.good { background: var(--olive); border-color: var(--olive); color: var(--cream); }
+html.look-sunseeker .fit:not(.good):not(.out) { background: transparent; border-color: var(--red); color: var(--red); }
+html.look-sunseeker .dest { margin: 32px 16px 0; border-bottom: 0; }
+html.look-sunseeker .dest-head { background: var(--red); border-bottom: 0; padding: 80px 32px 28px; }
+html.look-sunseeker .dest:nth-of-type(even) .dest-head { background: var(--olive); }
+html.look-sunseeker .dest:nth-of-type(even) .dest-head h2, html.look-sunseeker .dest:nth-of-type(even) .dest-head .verdict { color: var(--cream); }
+html.look-sunseeker .dest-head h2 { text-transform: uppercase; letter-spacing: .14em; font-size: clamp(36px, 6vw, 80px); color: var(--cream); }
+html.look-sunseeker .dest-head .verdict { color: var(--cream); font-family: var(--serif); font-style: italic; font-size: 17px; text-transform: none; }
+html.look-sunseeker .dest-body > div + div { border-left: 1px solid rgba(27, 26, 23, .16); }
+html.look-sunseeker .dest-body h4, html.look-sunseeker .facts dt { color: var(--red); }
+html.look-sunseeker .weekend li b { color: var(--olive); }
+html.look-sunseeker .picks { border-top: 1px solid var(--ink); }
+html.look-sunseeker .pick + .pick { border-left: 1px solid rgba(27, 26, 23, .16); }
+html.look-sunseeker .photo { background: var(--olive); }
+html.look-sunseeker .photo span { color: var(--cream); }
+html.look-sunseeker .pick .hname { font-size: 22px; }
+html.look-sunseeker .quote-line { border-color: var(--ink); color: var(--ink); font-family: var(--mono); font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; }
+html.look-sunseeker .quote-line.in { background: var(--olive); border-color: var(--olive); color: var(--cream); }
+html.look-sunseeker .more { color: var(--olive); font-family: var(--mono); font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; border-top: 1px solid rgba(27, 26, 23, .16); }
+html.look-sunseeker .foot { padding: 40px 32px; color: var(--ink); }
+
+/* On a phone the Close button stays pinned over the scrolling details, so it needs a solid backing there. */
+@media (max-width: 500px) and (max-height: 1000px), (max-height: 500px) and (max-width: 1000px) {
+  html.look-sunseeker .panel .close { background: var(--cream); }
+  html.look-sunseeker .panel .close:hover { background: var(--ink); }
+  html.look-sunseeker .panel-nav { top: -16px; margin: -16px -14px 14px; padding: 12px 14px 10px; }
+  html.look-sunseeker .panel-nav .close { background: var(--ink); color: var(--cream); }
+  html.look-sunseeker .panel-pos { order: 3; flex-basis: 100%; }
+}
+
+@media (max-width: 900px) {
+  html.look-sunseeker .hero, html.look-sunseeker .glance, html.look-sunseeker .dest, html.look-sunseeker .draft { margin-left: 0; margin-right: 0; }
+  html.look-sunseeker .layout { padding: 0; }
+}

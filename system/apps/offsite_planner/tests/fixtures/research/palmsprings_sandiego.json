@@ -1,0 +1,487 @@
+{
+ "regions": [
+  {
+   "region": "Palm Springs area (Palm Springs, Rancho Mirage, Palm Desert, Indian Wells, La Quinta)",
+   "weather": {
+    "late_feb": {
+     "avg_high_f": 74,
+     "avg_low_f": 50,
+     "monthly_precip_in": 1.1
+    },
+    "early_mar": {
+     "avg_high_f": 81,
+     "avg_low_f": 54,
+     "monthly_precip_in": 0.5
+    },
+    "water_temp_f": null,
+    "notes": "NOAA 1991-2020 normals for Palm Springs. Dry and sunny most days; February is one of the wettest months but still only ~4 rain days. Nights in the 40s-50s need layers. No ocean; hotel pools are heated.",
+    "source": "https://www.currentresults.com/Weather/California/Places/palm-springs-temperatures-by-month-average.php"
+   },
+   "travel_summary": "Fly SFO-PSP nonstop (United and Alaska, many daily, ~1h35-1h45 on 76-seat regional jets); hotels are 10-35 minutes from PSP, so flight+drive is ~2-2.3h and ~3-3.5h door-to-door from arriving at SFO. All candidates pass the 4h rule. Driving from SF (~7.5-8h) does not. With ~100+ travelers incl. families, the group will span several small-jet flights; book early for peak season.",
+   "experience_summary": "Reliable sun, mid-70s days and cool evenings: pool time, mountain views, midcentury architecture, hiking in Indian Canyons, the Aerial Tramway up to snowy pines, the Living Desert zoo, and the Palm Springs Surf Club wave pool. Downtown hotels (Ace, Thompson, Rowan) give a walkable design-town weekend; the mid-valley resorts (Omni, Grand Hyatt, La Quinta) give a self-contained campus where kids hit water parks while adults meet.",
+   "risks": [
+    "Peak season pricing: most design-forward properties publish $550-1,300/night for Feb-Mar; only Ace, Omni (late Feb) and Hotel Paseo land near the $300-500 band",
+    "Option 2 (Fri Mar 5 - Sun Mar 7, 2027) falls on BNP Paribas Open main-draw weekend (tournament Feb 28 - Mar 14, 2027; main draw from Mar 3) -- valley-wide rate spikes and sellouts, worst in Indian Wells/La Quinta/Palm Desert. Option 1 (Feb 26-28) is clearly better",
+    "Option 1 checkout day Feb 28 is BNP qualifying day 1 -- minor traffic only",
+    "Modernism Week runs Feb 11-21, 2027 -- ends before Option 1, but makes February averages look inflated",
+    "Desert X is not running in spring 2027 (moved to Oct 2027); Coachella is April -- no conflict",
+    "Many of the area's best-recognized hotels (Michelin Key: Sparrows Lodge, Holiday House, Dive, La Serena Villas) are tiny (<50 keys) and/or adults-only -- not viable for 41 rooms with families",
+    "Small regional jets into PSP: fares and seat availability can be tight on peak weekends"
+   ],
+   "hotels": [
+    {
+     "name": "Ace Hotel & Swim Club Palm Springs",
+     "area": "Palm Springs",
+     "website": "https://acehotel.com/palm-springs/",
+     "group_sales": {
+      "email": "sales@acehotelpsp.com",
+      "email_source": "Ace's official contact page lists Sales and Events as sales@acehotelpsp.com (https://acehotel.com/contact/; also in structured data on https://acehotel.com/palm-springs/goings-on/calendar/). Older alternates: sales.psp@acehotel.com (2023 event-space PDF), enquire.ps@acehotel.com (Visit Greater Palm Springs listing). Ace's site blocks automated fetch, so confirmed via search-indexed copy of the official page.",
+      "phone": "(760) 325-9900",
+      "rfp_form_url": null
+     },
+     "rooms_total": 179,
+     "meeting_space": "~9,700 sq ft total (Cvent). The Commune: 5,552 sq ft incl. indoor/outdoor (~3,000 sq ft indoor), theater ~215-242, banquet 200, classroom 84-200; Clubhouse 1st floor 1,273 sq ft and 2nd floor 2,423 sq ft; Stargazing Deck 500 sq ft.",
+     "est_nightly_rate": {
+      "low": 350,
+      "high": 500,
+      "basis": "Kayak monthly averages: Feb $410, Mar $442; recent weekend-night avg $367. Within target band.",
+      "source": "https://www.kayak.com/Palm-Springs-Hotels-Ace-Hotel-and-Swim-Club.32348.ksp"
+     },
+     "travel_from_sfo": {
+      "airport": "PSP (Palm Springs International)",
+      "flight_hrs": 1.7,
+      "drive_hrs": 0.17,
+      "total_hrs": 1.87,
+      "notes": "Nonstop SFO-PSP on United and Alaska (SkyWest E175 regional jets), ~1h35-1h45 scheduled, many daily departures. PSP to hotel ~2.6 mi. Flight+drive is well under 4h; with ~1h at SFO before departure and deplaning/bags it is ~3-3.5h door-to-door from arriving at SFO. Driving SF to Palm Springs (~480 mi, 7.5-8h) fails the 4h rule."
+     },
+     "recognition": [
+      {
+       "name": "MICHELIN Guide listed hotel (no Key)",
+       "url": "https://guide.michelin.com/us/en/hotels-stays/palm-springs-area/ace-hotel-swim-club-3051"
+      },
+      {
+       "name": "MICHELIN Guide article: 'More Than Modernism in the Boutique Hotels of Palm Springs'",
+       "url": "https://guide.michelin.com/us/en/article/travel/palm-springs-hotels-michelin-guide"
+      }
+     ],
+     "activities": [
+      "Two pools, Feel Good Spa, King's Highway diner, Amigo Room bar",
+      "Programmed events: DJ pool sets, live music, yoga, stargazing deck",
+      "Nearby: Palm Springs Aerial Tramway, Indian Canyons hikes, Moorten Botanical Garden, Palm Springs Surf Club (wave pool), downtown"
+     ],
+     "family_friendly": "Kids are welcome and there is lots of space to roam, but there is no kids' club and weekend pool scenes with DJs skew adult. Workable for families with a planned off-site kids program (tram, zoo, surf club).",
+     "vibe": "A converted 1960s motor lodge turned folk-modern desert hangout: tents-and-campfire Commune, lively pool, low-key rooms. Feels creative and casual rather than luxe -- very on-brand for a tech team.",
+     "photo_url": "https://assets.simpleviewinc.com/simpleview/image/upload/crm/palmsprings/ACE-Commune-fire-pit-lawn_F9EE06D5-D2F1-43B4-B3DB40F56BC7EC12_97e49e08-7574-46a2-9d20088fae8eb6e0.jpg",
+     "concerns": [
+      "Rooms are basic/small for families; few suites",
+      "Party/pool-scene reputation on weekends; may clash with kids",
+      "Commune is the only sizeable room -- session + dining in the same space needs turnover",
+      "41 rooms is ~23% of inventory; weekend peak may require a sizable minimum F&B spend (wedding listing cites ~$12k minimum)",
+      "Photo is hotel-supplied via Visit Greater Palm Springs listing (acehotel.com blocks automated access)"
+     ],
+     "top_pick": true,
+     "sources": [
+      "https://acehotel.com/contact/",
+      "https://acehotel.com/palm-springs/private-spaces/rooms-specs/",
+      "https://acehotel.com/palm-springs/wp-content/uploads/sites/6/2023/02/Ace-Palm-Springs-Floor-Plans-Event-Spaces.pdf",
+      "https://www.cvent.com/venues/-/hotel/ace-hotel-swim-club-palm-springs/venue-d7bee890-3097-4859-ae2a-30ec62b67b38",
+      "https://www.visitgreaterpalmsprings.com/listing/ace-hotel-&-swim-club/25824/",
+      "https://www.kayak.com/Palm-Springs-Hotels-Ace-Hotel-and-Swim-Club.32348.ksp",
+      "https://guide.michelin.com/us/en/hotels-stays/palm-springs-area/ace-hotel-swim-club-3051"
+     ],
+     "transport": {
+      "airport": "PSP",
+      "drive_miles": 2.6,
+      "drive_mins": 9,
+      "drive_mins_bad_weather_or_traffic": 15,
+      "options": [
+       {
+        "mode": "Hotel shuttle",
+        "time_mins": null,
+        "cost_estimate": null,
+        "notes": "No airport shuttle found on Ace or booking-site listings."
+       },
+       {
+        "mode": "Rideshare/taxi",
+        "time_mins": 9,
+        "cost_estimate": "~$15-20 UberX (Uber's 12-month PSP->Palm Springs average $17); PSP taxis may offer a $25 flat fare incl. airport fees",
+        "notes": "Cheapest and simplest option for staggered arrivals."
+       },
+       {
+        "mode": "Charter coach (whole group)",
+        "time_mins": 10,
+        "cost_estimate": "$175-400/hr with ~4-5 hr minimums => ~$900-2,000 per coach per transfer day; ~$1,800-4,000 per 56-seat coach for Fri arrival + Sun departure (estimate from published rate ranges, not a quote)",
+        "notes": "Only efficient if the group is consolidated onto 1-2 arrival waves; SFO-PSP flights are 76-seat regional jets, so 60-90 people will arrive on several flights. Alternative: 14-passenger Sprinter vans timed to each flight. PSP lists permitted coach operators (Lin Lines, Carrera's Tours, Lux Bus America, TCS, Cardiff Limousine) and meet-and-greet DMCs (Destination Concepts, Eventis, Momentous Events, PRA)."
+       },
+       {
+        "mode": "Rental car",
+        "time_mins": 9,
+        "cost_estimate": "~$70-140/day in peak season (estimate) + hotel parking",
+        "notes": "All major rental brands are on-airport at PSP (short walk from terminal). Recommended if families want to do Joshua Tree, Living Desert or the tram on their own."
+       }
+      ],
+      "getting_around": {
+       "car_needed": "No for the core weekend (rideshare is cheap at ~$10-15 around town); optional for Joshua Tree or valley-wide outings.",
+       "walkable": "Smoke Tree Village shops/restaurants across the street; downtown Palm Canyon Dr is ~1.5-2 mi (bikes included in resort fee).",
+       "nearest_town": "Palm Springs",
+       "distance_to_town": "~2 mi to downtown Palm Springs",
+       "on_site_or_local_shuttle": "Bikes included in resort fee; no shuttle. The free BUZZ downtown trolley is no longer listed on SunLine Transit's site (Yelp marks it closed); do not count on it. SunLine buses (routes from PSP stops on Kirk Douglas Way / Tahquitz Canyon) and SunRide app-based microtransit run valley-wide but are slow for visitors.",
+       "activity_transport": "Palm Springs Aerial Tramway (Valley Station off Tramway Rd, north Palm Springs) ~6 mi/15 min; Indian Canyons hikes ~4 mi/10 min; Moorten Botanical Garden ~1 mi; Living Desert ~15 mi/25 min; Joshua Tree NP west entrance ~40 mi/55 min.",
+       "parking_per_night": "~$10 per car + tax, not included in resort fee (Priceline/Agoda listings; unconfirmed on Ace's site)"
+      },
+      "sources": [
+       "https://flypsp.com/parking-transportation/",
+       "https://www.uber.com/global/en/r/airports/psp/taxi/",
+       "https://www.priceline.com/hotel-deals/en-us/P3000002117/H40172/ace-hotel-and-swim-club-palm-springs.ssp",
+       "https://www.kayak.com/Palm-Springs-Hotels-Ace-Hotel-and-Swim-Club.32348.ksp",
+       "https://palmspringscharterbuscompany.com/56-passenger-charter-bus-rental/",
+       "https://umbrellacharter.com/charter-bus-prices/",
+       "https://www.price4limo.com/locations/california/charter-bus-rental-palm-springs/"
+      ]
+     }
+    },
+    {
+     "name": "Hotel Paseo, Autograph Collection",
+     "area": "Palm Desert",
+     "website": "https://www.hotelpaseo.com/",
+     "group_sales": {
+      "email": null,
+      "email_source": "No group-sales email published; hotel site lists only the general info@hotelpaseo.com (https://www.hotelpaseo.com/meetings-weddings/). The 'start planning' page is a newsletter signup, not an RFP.",
+      "phone": "(760) 340-9001",
+      "rfp_form_url": null
+     },
+     "rooms_total": 150,
+     "meeting_space": "~6,500 sq ft (hotel site). Grand Paseo Ballroom 3,200 sq ft (up to ~300; divides into two 1,600 sq ft rooms), Palm Boardroom 475 sq ft, 2,000 sq ft Event Lawn.",
+     "est_nightly_rate": {
+      "low": 350,
+      "high": 575,
+      "basis": "Kayak monthly averages: Feb $573, Mar $463; recent weekend-night avg $421. Around the top of target band.",
+      "source": "https://www.kayak.com/Palm-Desert-Hotels-Hotel-Paseo-Autograph-Collection.2997250.ksp"
+     },
+     "travel_from_sfo": {
+      "airport": "PSP (Palm Springs International)",
+      "flight_hrs": 1.7,
+      "drive_hrs": 0.42,
+      "total_hrs": 2.12,
+      "notes": "Nonstop SFO-PSP on United and Alaska (SkyWest E175 regional jets), ~1h35-1h45 scheduled, many daily departures. PSP to hotel ~14 mi. Flight+drive is well under 4h; with ~1h at SFO before departure and deplaning/bags it is ~3-3.5h door-to-door from arriving at SFO. Driving SF to Palm Springs (~480 mi, 7.5-8h) fails the 4h rule."
+     },
+     "recognition": [
+      {
+       "name": "Marriott Autograph Collection (independent-design brand); no major guide award found",
+       "url": "https://www.marriott.com/en-us/hotels/ctdak-hotel-paseo-autograph-collection/events/social-events/"
+      }
+     ],
+     "activities": [
+      "Pool with cabanas and vintage Airstream bar; spa",
+      "Steps from El Paseo shopping, galleries and restaurants",
+      "Nearby: The Living Desert Zoo & Gardens (~10 min) -- top kid attraction; McCallum Theatre; Bump & Grind hiking trail"
+     ],
+     "family_friendly": "Fair: kids allowed and the Living Desert zoo is close, but there is a single pool and no kids' program.",
+     "vibe": "A newer low-rise boutique hotel with a breezy desert-modern look on Palm Desert's chic shopping street. Quiet, polished and good value; less of a 'scene' than Palm Springs proper.",
+     "photo_url": "https://www.hotelpaseo.com/site/assets/files/13635/hotel_paseo_exterior-dusk_1.650x500.jpg",
+     "concerns": [
+      "41 rooms is ~27% of inventory; ballroom 3,200 sq ft is fine for 50-80 but limited for simultaneous dining + sessions",
+      "Limited on-site family activities",
+      "Weaker recognition than other picks",
+      "Option 2 overlaps BNP Paribas Open (Palm Desert is ~10 min from the venue)"
+     ],
+     "top_pick": false,
+     "sources": [
+      "https://www.hotelpaseo.com/meetings-weddings/",
+      "https://www.cvent.com/venues/palm-desert/boutique-hotel/hotel-paseo-autograph-collection/venue-eac56e03-9ef5-4fb1-8e63-47a7dd2d8ea3",
+      "https://www.marriott.com/en-us/hotels/ctdak-hotel-paseo-autograph-collection/events/social-events/",
+      "https://www.kayak.com/Palm-Desert-Hotels-Hotel-Paseo-Autograph-Collection.2997250.ksp"
+     ],
+     "transport": {
+      "airport": "PSP",
+      "drive_miles": 13,
+      "drive_mins": 27,
+      "drive_mins_bad_weather_or_traffic": 40,
+      "options": [
+       {
+        "mode": "Hotel shuttle",
+        "time_mins": null,
+        "cost_estimate": "Included in ~$42 destination fee (local only)",
+        "notes": "Hotel FAQ lists a Mercedes shuttle in the destination fee; no evidence it serves PSP -- treat as local El Paseo-area car."
+       },
+       {
+        "mode": "Rideshare/taxi",
+        "time_mins": 27,
+        "cost_estimate": "~$35-42 UberX (Uber PSP->Palm Desert averages $35-42)",
+        "notes": null
+       },
+       {
+        "mode": "Charter coach (whole group)",
+        "time_mins": 30,
+        "cost_estimate": "$175-400/hr with ~4-5 hr minimums => ~$900-2,000 per coach per transfer day; ~$1,800-4,000 per 56-seat coach for Fri arrival + Sun departure (estimate from published rate ranges, not a quote)",
+        "notes": "Only efficient if the group is consolidated onto 1-2 arrival waves; SFO-PSP flights are 76-seat regional jets, so 60-90 people will arrive on several flights. Alternative: 14-passenger Sprinter vans timed to each flight. PSP lists permitted coach operators (Lin Lines, Carrera's Tours, Lux Bus America, TCS, Cardiff Limousine) and meet-and-greet DMCs (Destination Concepts, Eventis, Momentous Events, PRA)."
+       },
+       {
+        "mode": "Rental car",
+        "time_mins": 27,
+        "cost_estimate": "~$70-140/day in peak season (estimate) + hotel parking",
+        "notes": "All major rental brands are on-airport at PSP (short walk from terminal). Recommended if families want to do Joshua Tree, Living Desert or the tram on their own."
+       }
+      ],
+      "getting_around": {
+       "car_needed": "Optional: El Paseo is walkable; car or rideshare for Palm Springs and parks.",
+       "walkable": "El Paseo shopping/dining/galleries (one block); McCallum Theatre ~1.5 mi.",
+       "nearest_town": "Palm Desert",
+       "distance_to_town": "In town (El Paseo)",
+       "on_site_or_local_shuttle": "Local Mercedes house car and bikes in destination fee. The free BUZZ downtown trolley is no longer listed on SunLine Transit's site (Yelp marks it closed); do not count on it. SunLine buses (routes from PSP stops on Kirk Douglas Way / Tahquitz Canyon) and SunRide app-based microtransit run valley-wide but are slow for visitors.",
+       "activity_transport": "Living Desert ~3 mi/8 min; Palm Springs Aerial Tramway (Valley Station off Tramway Rd, north Palm Springs) ~19 mi/35 min; Joshua Tree NP south entrance ~45 mi/50 min.",
+       "parking_per_night": "Valet included in ~$42 destination fee (hotel FAQ); street parking on Larkspur Ln per reviews"
+      },
+      "sources": [
+       "https://www.hotelpaseo.com/faqs/",
+       "https://www.uber.com/global/en/r/cities/palm-desert-ca-us/",
+       "https://www.uber.com/global/en/r/airports/psp/taxi/",
+       "https://flypsp.com/parking-transportation/",
+       "https://palmspringscharterbuscompany.com/56-passenger-charter-bus-rental/",
+       "https://umbrellacharter.com/charter-bus-prices/",
+       "https://www.price4limo.com/locations/california/charter-bus-rental-palm-springs/"
+      ]
+     }
+    }
+   ],
+   "flights": {
+    "airports": [
+     {
+      "code": "PSP",
+      "name": "Palm Springs International Airport",
+      "airlines_nonstop_from_sfo": [
+       "United (United Express/SkyWest)",
+       "Alaska (Horizon/SkyWest)"
+      ],
+      "flight_time_hrs": 1.7,
+      "approx_daily_nonstops": "~5-8 per day combined in winter season (United several daily, roughly 07:00-21:00; Alaska ~2 daily per Google Flights' 14/week). Both are year-round per PSP.",
+      "typical_fare_roundtrip": "$150-350 (Google Flights recent low $147; peak-season Fri-out/Sun-back typically higher)",
+      "notes": "All flights are ~76-seat Embraer 175 regional jets, so 60-90 travelers will need 2-4+ flights each way; hold seats early. East Bay/South Bay families can use Southwest nonstops OAK-PSP (year-round) and SJC-PSP (seasonal, from Oct 1, 2026). Rental cars are on-airport; Uber/Lyft pickup at the south end of the terminal; taxis may offer a $25 flat fare."
+     },
+     {
+      "code": "ONT",
+      "name": "Ontario International Airport (backup)",
+      "airlines_nonstop_from_sfo": [
+       "United",
+       "Frontier"
+      ],
+      "flight_time_hrs": 1.5,
+      "approx_daily_nonstops": "~3-5 per day (United), plus Frontier on some days",
+      "typical_fare_roundtrip": "$100-330",
+      "notes": "Larger mainline jets and often cheaper fares, but the drive to the Coachella Valley is ~70-90 mi (1h15-1h45, worse on Friday afternoons on I-10 eastbound), putting total travel at ~3-3.5h -- borderline for the 4-hour rule. Use only as overflow."
+     }
+    ],
+    "group_tips": "Ask each airline's group desk (10+ passengers on the same itinerary) for a held block on 2-3 Friday-midday PSP flights and Sunday-afternoon returns; regional jets sell out on peak weekends. Since arrivals will be staggered, per-flight rideshare or 14-seat Sprinter vans beat a single 56-seat coach; book a coach only if the group consolidates onto one or two waves or for the Sunday hotel-to-airport run. Avoid Option 2 (Mar 5-7) if possible: BNP Paribas Open traffic and demand affect flights, rideshare surge and Hwy 111 down-valley.",
+    "sources": [
+     "https://flypsp.com/airline-baggage/",
+     "https://flypsp.com/parking-transportation/",
+     "https://www.google.com/travel/flights/flights-from-san-francisco-to-palm-springs.html?gl=US&hl=en-US",
+     "https://www.kayak.com/flight-routes/San-Francisco-SFO/Palm-Springs-PSP",
+     "https://www.priceline.com/flight-routes/en-us/SFO/PSP/flights-from-san-francisco-to-palm-springs.ssp",
+     "https://kesq.com/news/2026/07/21/psp-announces-the-reinstatement-of-nonstop-flights-to-sonoma-county/",
+     "https://www.kayak.com/flight-routes/San-Francisco-SFO/Ontario-ONT",
+     "https://www.flightroutes.com/SFO-ONT"
+    ]
+   }
+  },
+  {
+   "region": "San Diego area",
+   "weather": {
+    "late_feb": {
+     "avg_high_f": 64,
+     "avg_low_f": 52,
+     "precip_in_month": "1.5-2.2 in over ~6-7 days (February is the wettest month)",
+     "ocean_temp_f": 59
+    },
+    "early_mar": {
+     "avg_high_f": 65,
+     "avg_low_f": 53,
+     "precip_in_month": "0.8-1.5 in over ~6-8 days",
+     "ocean_temp_f": 59.5
+    },
+    "summary": "Mild, mostly sunny low-to-mid 60s days and low-50s nights; chance of a rainy day either weekend. Ocean is cold (~59F) -- beach play and tide-pooling yes, swimming mostly no (pools are heated). Gray whale migration season.",
+    "source": "https://www.weather-atlas.com/en/california-usa/san-diego-weather-february ; https://www.weather-atlas.com/en/california-usa/san-diego-weather-march ; https://www.sadiego.com/san-diego-weather-by-month/"
+   },
+   "travel_summary": "Easiest region from SFO: ~157 weekly nonstops (United, Alaska, Southwest, Frontier; up to ~22/day), 1h30-1h55 block time. Central properties (Mission Bay, Shelter Island, North Park, Coronado, La Jolla) are 10-30 min from SAN, so ~2.3-2.5h door-to-door from SFO. North County (Carlsbad/Oceanside) adds 40-75 min on I-5 (worst on Friday afternoons), ~3-3.6h total. Every candidate is within 4 hours.",
+   "experience_summary": "A San Diego weekend is low-friction: short flight, short transfer, and mild sunny weather. Families get the beach, bay and big-ticket attractions (Zoo, Balboa Park, SeaWorld, Birch Aquarium, LEGOLAND in Carlsbad) while the team meets; evenings are bonfires and s'mores on the sand or dinners in walkable neighborhoods. The trade-off is that late-Feb ocean is too cold for swimming, so kid fun centers on heated pools, tide pools, whale watching and theme parks.",
+   "risks": [
+    "Ocean ~59F and Feb is the wettest month -- plan indoor/backup programming; beaches are for walking and play, not swimming",
+    "Coronado/South Bay swimming closures from Tijuana River sewage occur (Silver Strand closed most of 2025) -- affects Coronado properties",
+    "Mandatory resort fees ($45-$55) and parking ($40-$60) add ~$90-$110/room/night on top of quoted rates at most resorts",
+    "Friday I-5 traffic for North County (Carlsbad/Oceanside) properties",
+    "Convention calendar looks light on target weekends (Feb 26-28: small 600-person event; TED2027 ends Mar 4; an unnamed Mar 6-7 event at city venues) -- re-check when quoting. Farmers Insurance Open at Torrey Pines is normally late Jan/early Feb, not a conflict.",
+    "Only one Michelin Key hotel (The LaFayette) fits the size need; the other SD Key (Orli La Jolla) is far too small",
+    "Also considered but not listed: Loews Coronado Bay (440 rooms, family programs, but a $220M renovation pending with unconfirmed dates plus Silver Strand water closures) and Pendry San Diego (design-forward, CNT RCA #5, but downtown Gaslamp and less family-oriented)"
+   ],
+   "hotels": [
+    {
+     "name": "Hotel del Coronado, Curio Collection by Hilton",
+     "area": "Coronado",
+     "website": "https://www.hoteldel.com/",
+     "group_sales": {
+      "email": "delmemories@hoteldel.com",
+      "email_source": "https://www.sandiego.org/members/meeting-planners/hotel-del-coronado/7120 (SDTA meeting-planner listing; the address looks like a general events/weddings inbox -- official meetings page uses an inquiry form instead)",
+      "phone": "(619) 435-6611",
+      "rfp_form_url": "https://www.hoteldel.com/gather/submit-inquiry/"
+     },
+     "rooms_total": 679,
+     "meeting_space": "96,000-97,000 sq ft event space, 40-52 venues incl. new Southpointe Event Center (15,130 sq ft clear-span ballroom), restored Victorian ballrooms, 77,600 sq ft private beach. (679 rooms + 98 suites per SDTA; 930+ keys including Shore House/Beach Village villas.)",
+     "est_nightly_rate": {
+      "low": 450,
+      "high": 650,
+      "basis": "KAYAK: January cheapest at ~$513 avg; Lumina Frontier shows typical Feb starting night ~$463. Plus $50 nightly charge and $59+ parking. Above target budget.",
+      "source": "https://www.kayak.com/Coronado-Hotels-Hotel-del-Coronado-Curio-Collection-by-Hilton.33071.ksp ; https://www.luminafrontier.ai/en/hotels/hotel-del-coronado/hotel-del-coronado-prices/"
+     },
+     "travel_from_sfo": {
+      "airport": "SAN (San Diego International)",
+      "flight_hrs": 1.6,
+      "drive_hrs": 0.3,
+      "total_hrs": 2.4,
+      "notes": "Nonstop SFO-SAN ~1h30-1h55 (United, Alaska, Southwest, Frontier; up to ~22/day). Total = flight + ~0.5h deplane/bags/rideshare + drive. SAN to Coronado ~20 min over the bridge. ~2.4h total."
+     },
+     "recognition": [
+      {
+       "name": "Conde Nast Traveler Readers' Choice 2024 - #15 Top Hotel in Southern California",
+       "url": "https://www.sandiego.org/latest-greatest/san-diego-is-a-big-winner-again-in-prestigious-readers-choice-awards"
+      },
+      {
+       "name": "National Historic Landmark (1888); $550M restoration completed 2025",
+       "url": "https://www.hoteldive.com/news/hotel-del-coronado-wraps-renovation-blackstone/751127/"
+      }
+     ],
+     "activities": [
+      "Wide sandy beach (one of the best in the US), beachfront fire pits/s'mores, bikes, pools, spa",
+      "Historic Victorian building tours, shops and many restaurants on-site",
+      "Walkable Coronado village, bay ferry to downtown, Coronado bike path",
+      "Family activities on site; confirm kids' camp schedule for the dates"
+     ],
+     "family_friendly": "Very good for families thanks to the beach and resort scale, but at a premium price.",
+     "vibe": "The iconic 1888 red-turreted Victorian beach palace, freshly restored, on Coronado's wide white beach. Big, buzzy and unmistakably 'San Diego classic'.",
+     "photo_url": "https://www.hoteldel.com/wp-content/uploads/2023/06/hotel-del-coronado-aerial-turret-pool-wecreate-2021.jpg",
+     "concerns": [
+      "OVER BUDGET: public rates ~$450-650+ plus $50 nightly fee and parking",
+      "Very large and busy; conference groups and tourists everywhere",
+      "Coronado/South Bay ocean water-quality closures (Tijuana River sewage) occur, especially after rain -- swimming may be closed (beach stays open)",
+      "Published email is likely a general events inbox; use the inquiry form"
+     ],
+     "top_pick": false,
+     "sources": [
+      "https://www.hoteldel.com/gather/meetings/",
+      "https://www.hoteldel.com/gather/submit-inquiry/",
+      "https://www.sandiego.org/members/meeting-planners/hotel-del-coronado/7120",
+      "https://www.sandiego.org/meeting-planners/planning-tools/region-neighborhood-guides/coronado",
+      "https://www.meetingstoday.com/articles/145378/san-diego-best-kept-secret-coronado-island",
+      "https://www.hoteldive.com/news/hotel-del-coronado-wraps-renovation-blackstone/751127/",
+      "https://www.kayak.com/Coronado-Hotels-Hotel-del-Coronado-Curio-Collection-by-Hilton.33071.ksp",
+      "https://www.luminafrontier.ai/en/hotels/hotel-del-coronado/hotel-del-coronado-prices/",
+      "https://lajollamom.com/loews-coronado-bay-resort/",
+      "https://www.priceline.com/flight-routes/en-us/SFO/SAN/flights-from-san-francisco-to-san-diego.ssp"
+     ],
+     "transport": {
+      "airport": "SAN",
+      "drive_miles": 9,
+      "drive_mins": 18,
+      "drive_mins_bad_weather_or_traffic": 35,
+      "options": [
+       {
+        "mode": "Hotel shuttle",
+        "time_mins": null,
+        "cost_estimate": null,
+        "notes": "Official FAQ: no airport shuttle (~15 min from SAN). Paid transfers through the hotel's partner, AMA Transportation."
+       },
+       {
+        "mode": "Private car service",
+        "time_mins": 18,
+        "cost_estimate": null,
+        "notes": "AMA Transportation (exclusive partner): book via hotel reservations 1-800-468-3533; pricing not published."
+       },
+       {
+        "mode": "Rideshare/taxi",
+        "time_mins": 18,
+        "cost_estimate": "~$25-40 UberX each way (estimate; over the Coronado Bridge)",
+        "notes": "Uber/Lyft/Waymo pickups at the SAN Transportation Plazas. UberXL is ~1.5x UberX; surge pricing adds 20-40% at peak. California law requires car seats/boosters for kids under 8 (or under 4'9\"); standard Uber/Lyft cars don't supply them, so families must bring seats or use a charter coach."
+       },
+       {
+        "mode": "Charter coach (whole group)",
+        "time_mins": 20,
+        "cost_estimate": "~$1,600-3,000 per 56-seat coach for arrival + departure transfers (estimate)",
+        "notes": "Coach drop-off at the main (south) entrance off Avenida del Sol. Coaches are billed at 4-5 h minimums, so a short airport run still costs ~4-5 h; each one-way transfer is billed separately, plus a ~10-20% driver tip. Arrivals spread across many Friday flights need 2-3 timed pickup waves, or a coach plus a minibus. Rough local rate cards: 56-seat coach $150-410/h (one source to $519/h), $1,600-3,800/day."
+       },
+       {
+        "mode": "Rental car",
+        "time_mins": 20,
+        "cost_estimate": "~$50-100/day standard car or minivan (estimate, not quoted for these dates) + hotel parking",
+        "notes": "SAN Rental Car Center is a ~5-10 min free shuttle ride from both terminals. Allow 30-45 min from bags to driving off on a busy Friday. Not needed; parking is expensive ($64-84/night)."
+       }
+      ],
+      "getting_around": {
+       "car_needed": "No. The beach, Orange Ave village shops/restaurants and bike paths are on foot or bike; the ferry reaches downtown.",
+       "walkable": "Coronado Beach (on property), Orange Avenue village dining and shops, and kids' parks. Bike rentals ride the flat island.",
+       "nearest_town": "Coronado Village (Orange Ave)",
+       "distance_to_town": "Adjacent; downtown San Diego ~6 mi by bridge or a 15-min ferry",
+       "on_site_or_local_shuttle": "Free Coronado Summer Shuttle runs only in summer (June-Sept), so not in Feb/Mar. MTS bus 904 serves the hotel to the Ferry Landing (~2 mi) year-round. The Coronado Island Express electric cart service is suspended.",
+       "activity_transport": "Coronado Ferry (Flagship): Ferry Landing to Broadway Pier hourly, or to Convention Center every 30 min, $9 one way (age 4+), 15 min; USS Midway at Broadway Pier; San Diego Zoo ~9 mi (20 min); SeaWorld ~12 mi; LEGOLAND ~40 mi (50-90 min)",
+       "parking_per_night": "$64 self (north garage) / $84 valet (official map & directions page)"
+      },
+      "sources": [
+       "https://www.hoteldel.com/faq/",
+       "https://www.hoteldel.com/map-directions/",
+       "https://amasdtransportation.com/",
+       "https://www.flagshipsd.com/ferry-routes",
+       "https://sandiegoexplorer.com/san-diego-ferry-to-coronado-ferry-schedule/",
+       "https://discovercoronado.com/free-summer-shuttle/",
+       "https://sandiegocoachbuscompany.com/san-diego-charter-bus-prices/"
+      ]
+     }
+    }
+   ],
+   "flights": {
+    "airports": [
+     {
+      "code": "SAN",
+      "name": "San Diego International Airport",
+      "airlines_nonstop_from_sfo": [
+       "United",
+       "Alaska",
+       "Southwest",
+       "Frontier"
+      ],
+      "flight_time_hrs": 1.6,
+      "approx_daily_nonstops": "~14-19/day (United ~7-9, Alaska ~6-7, Southwest ~3-8, Frontier ~0-1); first ~6:30am, last ~10:40pm",
+      "typical_fare_roundtrip": "$120-300 (estimate; Kayak shows one-way deals from ~$56, but Friday-out/Sunday-back in late Feb/early Mar runs higher)",
+      "notes": "Mainline 737/A320-size jets (~150-180 seats), so 60-90 people fit on 3-5 flights. The airport is 3 mi from downtown: central hotels are 10-20 min away, North County 40-105 min. Also relevant for Bay Area travellers: OAK-SAN (Southwest ~9/day weekdays, 6 Sat, 9 Sun, ~1h30; Alaska ~3-4/day) and SJC-SAN (Southwest ~10-11/day, Alaska ~5-6/day, ~1h25-1h40). These help East Bay/South Bay families and add Southwest fares and free checked bags."
+     },
+     {
+      "code": "CLD",
+      "name": "McClellan-Palomar Airport (Carlsbad)",
+      "airlines_nonstop_from_sfo": [
+       "United (United Express/SkyWest)"
+      ],
+      "flight_time_hrs": 1.5,
+      "approx_daily_nonstops": "2/day SFO-CLD (since Mar 30, 2026; morning and evening departures)",
+      "typical_fare_roundtrip": "~$40+ more than SFO-SAN at launch (North County Pipeline); exact range not found",
+      "notes": "CORRECTION to the brief's assumption: CLD DOES now have SFO nonstops. United relaunched service on Mar 30, 2026 with 2 daily SFO and 2 daily DEN flights on 76-seat E175s; Wikipedia still lists it, but I found no late-2026 confirmation of current frequency. CLD is ~4-5 mi from Omni La Costa and Park Hyatt Aviara and ~11 mi from The Seabird, so it skips Friday I-5 traffic entirely. With only ~150 seats/day, it suits a subset of the group, not 60-90 people. Small terminal; limited rental cars and rideshare supply."
+     }
+    ],
+    "group_tips": "Book Friday-midday arrivals (land before ~2pm) so North County transfers beat the 3-6:30pm I-5 northbound peak, and Sunday departures after ~1pm. For a central hotel (Paradise Point, Kona Kai, LaFayette, Hotel del), rideshare at ~$15-40 per car is simplest; a charter coach makes sense mainly for families with young kids (no car seats needed on a coach) or for North County hotels, where 20-40 separate $70-110 rideshares in Friday traffic cost about as much as 1-2 coaches. Run coaches in timed waves matched to flight clusters. Consider routing North County attendees via CLD (2 daily United nonstops) or via the free San Diego Flyer to the Coaster train (Old Town to Carlsbad/Oceanside, $6.50 adult). Rental cars only for families planning LEGOLAND or beach day trips; hotel parking runs $38-84/night.",
+    "sources": [
+     "https://www.flightsfrom.com/SFO-SAN",
+     "https://www.flightconnections.com/flights-from-sfo-to-san",
+     "https://www.kayak.com/flight-routes/San-Francisco-SFO/San-Diego-SAN",
+     "https://www.southwest.com/en/flights/flights-from-oakland-to-san-diego",
+     "https://www.flightsfrom.com/OAK-SAN",
+     "https://www.google.com/travel/flights/flights-from-san-jose-to-san-diego.html?gl=US&hl=en-US&ucbcb=1",
+     "https://flightq.app/flights/sjc-to-san",
+     "https://airlinegeeks.com/2025/10/21/united-returns-to-california-airport-after-a-decade/",
+     "https://ncpipeline.substack.com/p/united-airlines-returns-to-palomar",
+     "https://www.nbcsandiego.com/news/local/commercial-flights-united-airlines-palomar-airport-carlsbad/3944161/",
+     "https://en.wikipedia.org/wiki/McClellan%E2%80%93Palomar_Airport",
+     "https://www.san.org/news-articles/the-san-diego-flyer-is-a-hassle-free-green-connection-to-san/",
+     "https://deeparrival.com/news/san-diego-regional-transit-fare-increase-october-2026/",
+     "https://trafficpredict.com/routes/san-diego-to-carlsbad/",
+     "https://carlsbadtriathlon.com/united-states/california/san-diego/"
+    ]
+   }
+  }
+ ]
+}

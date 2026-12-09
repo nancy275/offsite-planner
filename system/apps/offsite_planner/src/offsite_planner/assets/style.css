@@ -1,0 +1,199 @@
+/* Base layout and components. The look itself (colours, type, rules) is set in sunseeker.css. */
+
+:root {
+  --cream: #f4efe3;
+  --red: #ff4900;          /* fire engine */
+  --sky: #b2d5e9;          /* misty morning */
+  --lilac: #d9a5cd;        /* mystic bliss */
+  --gold: #cca800;         /* gilded harvest */
+  --ink: #020001;          /* midnight magic, for small text */
+  --rule: 1px dashed var(--red);
+  --serif: Georgia, "Times New Roman", serif;
+  --mono: ui-sans-serif, system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+html { background: var(--cream); }
+body { margin: 0; font-family: var(--mono); font-size: 12px; line-height: 1.45; color: var(--ink); background: var(--cream); text-transform: uppercase; }
+a { color: var(--red); }
+h1, h2 { font-family: var(--serif); font-weight: 400; text-transform: none; color: var(--red); margin: 0; }
+h1 { font-size: clamp(64px, 10vw, 128px); line-height: .9; letter-spacing: -.01em; }
+h2 { font-size: 34px; line-height: 1; }
+
+/* Top bar and hero */
+.topbar { display: grid; grid-template-columns: 1fr 2fr 1fr; align-items: center; gap: 16px; padding: 30px 16px; border-bottom: var(--rule); color: var(--red); }
+.topbar .center { text-align: left; }
+.views { display: flex; flex-wrap: wrap; gap: 8px 20px; justify-content: flex-end; align-items: center; }
+.views a { text-decoration: none; }
+.views a.on { text-decoration: underline; text-underline-offset: 3px; }
+.hero { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; padding: 26px 16px 22px; border-bottom: var(--rule); flex-wrap: wrap; }
+.counts { display: flex; flex-direction: column; align-items: flex-end; gap: 4px; color: var(--red); }
+.count b { font-weight: 700; }
+
+/* Buttons and fields */
+button { font: inherit; text-transform: uppercase; letter-spacing: .02em; padding: 9px 16px; border: 1px solid var(--red); border-radius: 0; background: var(--red); color: var(--cream); cursor: pointer; }
+button:hover { background: var(--ink); border-color: var(--ink); }
+button.ghost { background: transparent; color: var(--red); }
+button.ghost:hover { background: var(--red); color: var(--cream); }
+button.small { padding: 4px 10px; }
+button.link { background: none; border: 0; padding: 0; color: var(--red); }
+button.link:hover { text-decoration: underline; text-underline-offset: 3px; background: none; }
+select, input, textarea { font: inherit; text-transform: none; color: var(--ink); background: transparent; border: 0; border-bottom: var(--rule); border-radius: 0; padding: 6px 2px; width: 100%; }
+textarea { border: var(--rule); padding: 8px; }
+select:focus, input:focus, textarea:focus { outline: none; background: rgba(178, 213, 233, .25); }
+
+/* Filters */
+.filters { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 16px; border-bottom: var(--rule); flex-wrap: wrap; }
+.chips { display: flex; gap: 4px; flex-wrap: wrap; }
+.chip { background: transparent; color: var(--red); border: 1px solid transparent; padding: 5px 10px; }
+.chip:hover { background: transparent; border-color: var(--red); }
+.chip.on { background: var(--red); color: var(--cream); border-color: var(--red); }
+.chip:not(.on):hover { background: var(--sky); border-color: var(--sky); color: var(--ink); }
+select#status-filter { width: auto; border: 1px solid var(--red); padding: 5px 8px; color: var(--red); text-transform: uppercase; }
+
+/* Table */
+.layout { display: flex; align-items: flex-start; }
+table.hotels { flex: 1; border-collapse: collapse; }
+.hotels th { text-align: left; font-weight: 400; color: var(--red); padding: 12px 16px; border-bottom: var(--rule); }
+.hotels th span { opacity: .75; }
+.hotels td { padding: 14px 16px; border-bottom: var(--rule); vertical-align: top; }
+.hotels tr.region-head td { padding: 28px 16px 12px; font-family: var(--serif); font-size: 44px; line-height: 1; color: var(--red); text-transform: none; }
+.flight-line { display: block; font-family: var(--mono); font-size: 12px; line-height: 1.45; text-transform: uppercase; color: var(--ink); margin-top: 10px; }
+.flight-more { margin-top: 6px; }
+.flight-more summary { cursor: pointer; color: var(--red); text-decoration: underline; text-underline-offset: 3px; }
+.flight-more ul { margin: 6px 0; padding-left: 18px; text-transform: none; }
+.flight-more p { margin: 6px 0; max-width: 900px; text-transform: none; }
+.hotels tr.hotel { cursor: pointer; }
+.hotels tr.hotel:hover td { background: rgba(178, 213, 233, .3); }
+.hotels tr.hotel.selected td { background: rgba(217, 165, 205, .35); }
+.hname { font-family: var(--serif); font-size: 24px; line-height: 1.05; text-transform: none; color: var(--red); }
+.hmeta { color: var(--ink); opacity: .85; margin-top: 4px; }
+.contact { text-transform: none; word-break: break-all; }
+.contact .form { text-transform: uppercase; }
+/* A contact's name breaks between words; only a long email may break anywhere. */
+.contact .who { word-break: normal; overflow-wrap: anywhere; }
+.flags { margin-top: 6px; display: flex; gap: 8px; flex-wrap: wrap; }
+.flag { color: var(--red); }
+.flag.top { background: var(--gold); color: var(--ink); padding: 0 4px; }
+.flag.soft { background: var(--lilac); color: var(--ink); padding: 0 4px; }
+.flag.warn { text-decoration: underline; text-underline-offset: 2px; }
+.quote .na { opacity: .6; }
+/* A hotel's own website, from the list, the open hotel and the overview cards. */
+.site-link { color: var(--red); text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+.site-line { margin: 6px 0 0; }
+.pick .hname a { color: inherit; text-decoration: none; }
+.pick .hname a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.pick .site-link { display: inline-block; margin-top: 10px; }
+/* The estimated weekend room total that sits beside each nightly rate (tracker and overview). */
+.est-total { white-space: nowrap; }
+.est-total.block { display: block; margin-top: 4px; opacity: .8; white-space: normal; }
+.quote .est-total { display: block; margin-top: 2px; opacity: .8; }
+.est-basis { opacity: .7; text-transform: none; }
+
+/* Status labels: filled for replies, outlined for sent, dashed for not started */
+.pill { display: inline-block; padding: 2px 7px; border: 1px solid var(--red); color: var(--red); white-space: nowrap; }
+.pill.not_sent { border-style: dashed; }
+.pill.replied { background: var(--red); color: var(--cream); }
+.pill.follow_up { background: var(--ink); border-color: var(--ink); color: var(--cream); }
+.pill.sent { background: var(--sky); border-color: var(--sky); color: var(--ink); }
+.pill.declined { text-decoration: line-through; border-color: transparent; }
+.pill.skip { border-color: transparent; opacity: .55; }
+
+/* Side panel */
+.panel { width: 460px; flex-shrink: 0; border-left: var(--rule); padding: 20px 18px; position: sticky; top: 0; max-height: 100vh; overflow: auto; background: var(--cream); }
+.panel h2 { font-size: 40px; margin-right: 70px; }
+.panel h3 { font-weight: 400; color: var(--red); margin: 22px 0 8px; padding-top: 12px; border-top: var(--rule); font-size: 12px; }
+.panel .close { float: right; }
+.panel p, .panel li { text-transform: none; }
+.email-preview { border: var(--rule); padding: 12px; white-space: pre-wrap; text-transform: none; max-height: 280px; overflow: auto; }
+.email-preview .subj { font-weight: 700; margin-bottom: 8px; white-space: normal; }
+.actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+.fields { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 14px; }
+.fields label { display: block; color: var(--red); }
+.fields .full { grid-column: 1 / -1; }
+/* Notes often hold several lines (two quotes side by side), so their line breaks are kept. */
+.notes-text { white-space: pre-line; }
+.fields b { font-weight: 400; color: var(--red); text-decoration: underline; text-underline-offset: 3px; }
+.history { list-style: none; margin: 0; padding: 0; }
+.history li { padding: 6px 0; border-bottom: var(--rule); }
+.history li span { margin-right: 10px; color: var(--red); }
+.about { margin-top: 14px; }
+.about summary { cursor: pointer; color: var(--red); text-decoration: underline; text-underline-offset: 3px; }
+.about p { margin: 8px 0; }
+.about ul { margin: 4px 0; padding-left: 18px; }
+.sources a { word-break: break-all; }
+table.transport { width: 100%; border-collapse: collapse; margin: 8px 0 6px; }
+.transport th { text-align: left; font-weight: 400; color: var(--red); padding: 4px 6px; border-bottom: var(--rule); }
+.transport td { padding: 7px 6px; border-bottom: var(--rule); vertical-align: top; text-transform: none; }
+.transport td b { text-transform: uppercase; font-weight: 400; color: var(--red); }
+.transport td:nth-child(2) { white-space: nowrap; }
+.around p { margin: 7px 0; }
+.around b { font-weight: 400; color: var(--red); text-transform: uppercase; }
+.saved { align-self: center; }
+.error { margin: 0; padding: 12px 16px; border-bottom: var(--rule); background: var(--red); color: var(--cream); }
+
+/* Footer and dialog */
+.foot { display: flex; justify-content: space-between; gap: 16px; padding: 28px 16px; color: var(--red); flex-wrap: wrap; }
+dialog { background: var(--cream); color: var(--ink); border: 1px solid var(--red); border-radius: 0; width: min(760px, 94vw); padding: 24px; font-family: var(--mono); font-size: 12px; text-transform: uppercase; }
+dialog::backdrop { background: rgba(244, 239, 227, .8); }
+dialog label { display: block; margin: 14px 0; color: var(--red); }
+dialog .hint { text-transform: none; }
+dialog code { font-family: var(--mono); background: var(--red); color: var(--cream); padding: 0 3px; }
+.hint { margin: 6px 0 0; }
+.row-end { display: flex; justify-content: flex-end; gap: 8px; margin-top: 12px; }
+
+@media (max-width: 900px) {
+  .topbar { grid-template-columns: 1fr; }
+  .views { justify-content: flex-start; }
+  .layout { flex-direction: column; }
+  .panel { width: 100%; position: static; max-height: none; border-left: 0; border-top: var(--rule); }
+  .hotels th:nth-child(4), .hotels td:nth-child(4), .hotels th:nth-child(5), .hotels td:nth-child(5) { display: none; }
+}
+.hotels th:nth-child(4), .hotels th:nth-child(5) { white-space: nowrap; }
+.hotels th:nth-child(4) br, .hotels th:nth-child(5) br { display: block; content: ""; }
+
+/* The research record as saved, tucked inside "About this hotel" */
+.raw { margin-top: 10px; }
+.raw pre { font-family: var(--mono); font-size: 11px; text-transform: none; white-space: pre-wrap; word-break: break-word; border: var(--rule); padding: 8px; max-height: 320px; overflow: auto; margin: 6px 0 0; }
+
+/* On a phone (either way round): the hotel's details open over the list instead of below it, the table fits the
+   screen, and text fields are big enough that iOS does not zoom in on them. The whole row opens a hotel. */
+@media (max-width: 500px) and (max-height: 1000px), (max-height: 500px) and (max-width: 1000px) {
+  .panel { position: fixed; inset: 0; z-index: 10; width: auto; max-height: none; border: 0; padding: 16px 14px 32px; overflow: auto; }
+  body.panel-open { overflow: hidden; }
+  .panel h2 { font-size: 32px; }
+  .panel .close { position: sticky; top: 0; z-index: 1; background: var(--cream); }
+  .hotels th:nth-child(6), .hotels td:nth-child(6) { display: none; }
+  .hotels th, .hotels td { padding-left: 10px; padding-right: 10px; }
+  .hotels tr.region-head td { font-size: 36px; }
+  .contact { word-break: break-word; overflow-wrap: anywhere; }
+  .fields { grid-template-columns: 1fr; }
+  select, input, textarea { font-size: 16px; }
+}
+
+/* A finger needs bigger targets than a mouse. */
+@media (pointer: coarse) {
+  button, .chip, select#status-filter { min-height: 44px; }
+  button.link, .views a { display: inline-flex; align-items: center; min-height: 44px; }
+  .flight-more summary, .about summary { padding: 12px 0; }
+  .fields select, .fields input { min-height: 44px; }
+  .sources li { padding: 7px 0; }
+}
+
+/* Presenting (overview and summary): the Tracker link is hidden until the switch is turned off. */
+.presenting .tracker-link { display: none; }
+
+/* Archived destinations: a quiet tag on their heading, and the owner's Archive / Restore button beside it. */
+.archive-toggle { margin-left: 14px; vertical-align: middle; font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; }
+.archived-tag { margin-left: 10px; vertical-align: middle; font-family: var(--mono); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--ink); opacity: .6; }
+.hotels tr.region-head.archived td { opacity: .75; }
+
+/* Settings page and the first-run note that points to it. */
+.setup-note { margin: 16px 16px 0; padding: 12px 32px; background: var(--red); color: var(--cream); }
+.setup-note a { color: inherit; }
+.settings { padding: 0 16px 32px; }
+.settings .fields { padding: 16px 0; }
+.settings-hint { padding: 12px 0 0; text-transform: none; }
+.hint-inline { text-transform: none; opacity: .7; }
+fieldset.destination { border: 0; border-bottom: var(--rule); margin: 0; padding: 16px 0; }
+fieldset.destination legend { font-family: var(--serif); font-size: 24px; color: var(--red); padding: 0; }
+.settings-save { position: sticky; bottom: 0; padding: 12px 0; background: var(--cream); border-top: var(--rule); }

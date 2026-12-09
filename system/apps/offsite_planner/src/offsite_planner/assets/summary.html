@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en" class="look-sunseeker">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>In brief</title>
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/overview.css">
+<link rel="stylesheet" href="/assets/summary.css">
+<link rel="stylesheet" href="/assets/sunseeker.css">
+</head>
+<body data-page="in brief">
+<header class="topbar">
+  <span data-trip="brand"></span>
+  <span class="center" data-trip="status"></span>
+  <nav class="views">
+    <a class="tracker-link" href="/">Tracker</a>
+    <a href="/overview">Location overview</a>
+    <a class="on" href="/summary">In brief</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>The <em>short</em> version</h1>
+  <div class="counts" id="counts"></div>
+</section>
+
+<section class="glance">
+  <h3 class="band-label">Key dates</h3>
+  <ul class="key-dates" id="key-dates"></ul>
+</section>
+
+<section class="glance">
+  <h3 class="band-label">Quotes so far <span class="est-basis">cheapest first &middot; est. total = rate x <span data-trip="stay"></span>, before taxes and fees</span></h3>
+  <table class="compare summary-quotes">
+    <thead><tr><th>Hotel</th><th data-trip="option1"></th><th data-trip="option2"></th><th>Decide by</th></tr></thead>
+    <tbody id="quote-rows"></tbody>
+  </table>
+</section>
+
+<section class="glance">
+  <h3 class="band-label">Destinations</h3>
+  <table class="compare summary-dest">
+    <thead><tr><th>Destination</th><th>Fit</th><th>Door to door</th><th>Typical rate<br><span class="est-basis">/ night &middot; est. total</span></th><th>Quotes</th><th>Key points</th></tr></thead>
+    <tbody id="dest-rows"></tbody>
+  </table>
+</section>
+
+<footer class="foot">
+  <span>[Rates are estimates until hotels quote. Totals are <span data-trip="stay"></span>, before taxes, resort fees and group discounts]</span>
+  <span data-trip="footer"></span>
+</footer>
+
+<script src="/assets/trip.js"></script>
+<script src="/assets/totals.js"></script>
+<script src="/assets/present.js"></script>
+<script src="/assets/summary.js"></script>
+<!--SHELL-->
+</body>
+</html>

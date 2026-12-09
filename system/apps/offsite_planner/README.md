@@ -1,0 +1,21 @@
+# offsite-planner
+
+Plan a team offsite: compare destinations and hotels, send RFP emails yourself, and track hotel replies and quotes.
+
+- `/settings` (owner only, linked from the tracker) is what the trip is: organization and trip name, one or two date options, rooms, the reply deadline, the target rate, the home airport, the longest trip that fits, the name that signs the email, and the destinations being compared with a write-up of each. It is saved in `tracker.json` under `settings`; a new planner starts with it blank (`store.BLANK_SETTINGS`) and every page, the starting RFP email and the deadline reader fill in from it (`assets/trip.js`). Nothing about a particular trip is written into the code. A destination's `match` is how the research names its region (the start of the name); research regions no destination claims are listed after the rest under their own names.
+- Hotels are read at request time from the research files in `data/offsite-planner/research/*.json` (override with `OFFSITE_PLANNER_RESEARCH_DIR`); the app never writes them. A file or record it cannot read is left out and named above the list.
+- What you record (status, quotes, pasted replies, each hotel's point of contact, history, the email template) is saved in `tracker.json` under the data dir (`data/.apps/offsite-planner/`, override with `OFFSITE_PLANNER_DATA_DIR`). Each hotel keeps its newest 200 history entries.
+- An open hotel is marked in the list ("Viewing"), and its panel has a bar with "Back to list" (or Esc, outside a text field), its place in the filtered list, and Prev / Next. Its point-of-contact card shows the named contact the owner recorded, or else the research's group sales email, phone and form. A save that leaves `contact` out keeps the one on record.
+- The app never sends email or touches a mail account: "Open in Gmail" and "Open in my mail app" only prefill a draft you send yourself.
+- When the workspace is shared, everyone but the owner gets a read-only view: the tracker shows where each request stands in place of the reply form, send buttons and template editor, and both save routes (`PUT /api/hotels/<id>`, `PUT /api/template`) answer 403 to them and write nothing. That holds for people given this app; someone given the whole workspace can still message its agents or edit files, which no check in the app reaches. Each change that goes through is logged with who made it in `access-log.jsonl` (bounded to about 1 MB).
+- The look (warm ivory, burnt orange and olive; Lora and Poppins, self-hosted) is `assets/sunseeker.css`, laid over the base layout in `assets/style.css`; both pages carry `class="look-sunseeker"`.
+- `/overview` is the location overview (a draft): one band per destination built from the same research and logged quotes, with hotel photos loaded from the hotels' own sites (a refused photo shows the hotel's name instead).
+- `/summary` ("In brief" in the page links) is the plan on one screen: key dates (reply deadline, each quote's decide-by date read from its notes, the two weekends), the quotes in so far cheapest first with estimated totals, and one line per destination (fit, door-to-door time, typical rate, quotes, key point and the one thing to watch). The per-destination write-ups come from the settings (below), shared with the overview.
+- Tests: `uv run --no-sync pytest` from this directory (the browser tests drive Fortress).
+
+## Who sees what
+
+- The owner and the **events team** (emails the owner lists under "Events team" on the tracker, saved as `events_team` in the tracker data, `PUT /api/events-team`, owner only) see all three pages. Only the owner can save anything.
+- Everyone else the planner is shared with (leadership) sees only `/overview` and `/summary`: `/` redirects to `/summary`, the pages are served without the Tracker link, and `/api/tracker` leaves each hotel's contact, notes, reply, fees and history and the email template blank. Each hotel's decide-by date is read from its notes on the server (`decide_by`) so the summary keeps it.
+- **Present** (on the overview and summary, for those who see the Tracker link) hides that link while showing the page on a screen; it only hides the link and does not change access.
+

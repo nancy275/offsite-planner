@@ -1,54 +1,65 @@
-# Your workspace
+<p align="center">
+  <img alt="Offsite Planner" src="template.svg" width="480">
+</p>
 
-This folder is your agent's home: everything it knows, everything it builds,
-and the machinery that keeps it running.
+# Offsite Planner
 
-## Creations
+<p align="center">
+  <a href="https://studio.imbue.com/open?git_url=https://github.com/nancy275/offsite-planner"><img alt="Open in Imbue Studio" height="64" src="https://img.shields.io/badge/Open%20in%20Imbue%20Studio-D8D1C0?style=for-the-badge"></a>
+</p>
 
-Broadly, in Imbue Studio you make "creations". These can be "code" (apps, skills, and
-the services behind them) or "data" (documents, images, notes).
+Didn't work? Create a Studio workspace and paste this to your agent:
+` /use-template https://github.com/nancy275/offsite-planner`
 
-Imbue Studio makes this easier by defining some conventions for the common things
-you'll want to make:
+## Why you care
 
-1. an "app" - something you can open as a tab and interact with
-2. a "skill" - teaches your agent how to do work you care about. A skill that
-   is automatically run on a schedule is called an "automation": a routine
-   (see `routines/` and the Routines app; the weekly Caretaker is the
-   built-in example)
-3. some "data" - documents, images, notes, or data created by your apps and
-   skills
-4. some "customizations" - changes to any of the above. Everything in Imbue Studio
-   can be modified by you!
+Getting group quotes for an offsite means emailing a dozen hotels, chasing replies, and comparing
+rooms, rates and sign-by dates across two sets of dates and several cities -- usually in a
+spreadsheet nobody else can read. This keeps all of it in one tracker and turns it into a clean
+overview you can hand to leadership.
 
-## What's here
+## How to use it
 
-- `apps/` - Everything you can open as a tab: the built-in apps (chat, the
-  terminal, Files, the browser, System Monitor) and the apps your agent builds for you. (A shortcut
-  to `system/apps/`.)
-- `skills/` - Everything your agent knows how to do: the built-in skills and
-  the ones it has learned for you. (A shortcut to `.agents/skills/`.)
-- `routines/` - Everything that runs on a schedule, one file each; the
-  Routines app shows them. (A shortcut to `system/routines/`.)
-- `data/` - Your workspace's data: documents and project folders, files
-  you've uploaded, your agent's memories, and each app's stored data.
-- `docs/` - Guides to this workspace: what it is, how it works, and a history
-  of where it came from.
-- `system/` - The machinery that runs the workspace: the apps themselves,
-  background services, scripts, and configuration. You can look around (every
-  folder has a README), and your agent maintains it for you.
+Open **Offsite Planner** from your workspace. It starts blank, with a note pointing to Settings.
 
-A few housekeeping files live alongside them:
+1. **Settings** -- describe the trip: organisation, event title, two date options, how many rooms,
+   the target nightly rate, the home airport and the longest acceptable trip, who signs the email,
+   and the destinations you are comparing, each with a short write-up (fit, weather, what to watch).
+2. **Research** -- put hotel research in `data/offsite-planner/research/` as JSON files (one per group
+   of regions, each hotel with its group-sales contact). Ask your agent to research hotels in your
+   destinations and write them; `system/apps/offsite_planner/tests/fixtures/research/` shows the shape.
+3. **Tracker** -- hotels are listed by destination. For each one, open a prefilled request-for-proposal
+   email in Gmail or your own mail app and send it yourself; mark it sent; when the hotel answers, paste
+   the reply and log rooms and rate for each date option, fees, the point of contact and notes. Hotels
+   with no answer after three days show as follow-up due. Archive a destination you have ruled out.
+4. **Location overview** -- one band per destination with its write-up, travel time, weather, photos and
+   the quotes logged so far.
+5. **In brief** -- the plan on one screen: reply deadline and each quote's decide-by date, the quotes
+   cheapest first with estimated totals, and one line per destination. **Present** hides the Tracker
+   link while you show it on a screen.
 
-- `README.md` - This file.
-- `CLAUDE.md` - The standing instructions your agent follows.
-- `pyproject.toml` and `uv.lock` - The Python project definition; the tooling
-  requires them at the top level.
+**Sharing.** When you share the workspace, visitors get a read-only view. Name your **events team** by
+email (on the Tracker) and they see the full tracker; anyone else, such as leadership, sees only the
+Location overview and In brief pages, without hotel contacts or notes. Only you can change anything.
 
-## Where things are kept safe
+The app never sends email or signs in to a mail account, so it needs no accounts, permissions or keys.
 
-The workspace is a git repository: code and configuration changes are
-committed as your agent works. Everything under `data/` is deliberately kept
-out of git (it can be large, personal, or both) and is protected by the
-workspace's continuous encrypted backup instead, along with the rest of the
-workspace. See `docs/` for details.
+## Ideas for making it yours
+
+- Have your agent write the research files on a schedule, re-checking group-sales contacts and
+  published rates for each destination every week.
+- Change the follow-up nudge from three days to whatever your hotels' reply times call for.
+- Add a third date option, or a per-night meeting-space budget alongside the room rate.
+- Add a CSV or spreadsheet export of the quotes for finance.
+- Restyle it in your company's colours and fonts.
+
+## What this is
+
+This repository is a published **Imbue Studio template**: a clean, bootable
+snapshot of what an agent built, ready to adapt into your own. It is NOT the
+generic workspace template -- it is this specific project.
+
+[`template.md`](template.md) is the full manifest -- what it is, how it
+works, what it needs to run, and what to adapt -- with the
+machine-readable half (recipe, requirements, and the environment it needs
+installed) in [`template.toml`](template.toml).

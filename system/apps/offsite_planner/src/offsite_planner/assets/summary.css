@@ -1,0 +1,31 @@
+/* Summary page: builds on style.css and overview.css (the compare table and fit labels). */
+.key-dates { list-style: none; margin: 0; padding: 0; }
+.key-dates li { display: grid; grid-template-columns: minmax(200px, 260px) 1fr; gap: 14px; padding: 10px 16px; border-bottom: var(--rule); text-transform: none; font-size: 13px; }
+.key-dates li b { font-weight: 500; }
+.summary-quotes td:first-child a, .summary-dest td:first-child a { font-size: 20px; }
+.hmeta.block { display: block; margin-top: 4px; font-size: 12px; }
+.muted { opacity: .6; }
+.points p { margin: 0; text-transform: none; font-size: 13px; }
+.points .watch { margin-top: 6px; opacity: .75; }
+.band-label .est-basis { margin-left: 8px; }
+
+@media (max-width: 900px) {
+  .key-dates li { grid-template-columns: 1fr; gap: 2px; }
+}
+
+/* On a phone each table row becomes a small card: the name on top, then one labelled line per column. */
+@media (max-width: 700px) {
+  .summary-quotes thead, .summary-dest thead { display: none; }
+  .summary-quotes, .summary-quotes tbody, .summary-quotes tr, .summary-quotes td,
+  .summary-dest, .summary-dest tbody, .summary-dest tr, .summary-dest td { display: block; width: auto; }
+  .summary-quotes tr, .summary-dest tr { padding: 12px 16px; border-bottom: var(--rule); }
+  .summary-quotes td, .summary-dest td, .compare.summary-dest td:nth-child(5) { display: grid; grid-template-columns: 110px 1fr; gap: 10px; padding: 4px 0; border: 0; }
+  .summary-quotes td:first-child, .summary-dest td:first-child { display: block; padding-bottom: 6px; }
+  .summary-quotes td[data-label]::before, .summary-dest td[data-label]::before { content: attr(data-label); color: var(--red); font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; padding-top: 2px; }
+  .est-total.block { display: block; }
+  .summary-dest td.points { display: block; }
+  table.summary-quotes, table.summary-dest { min-width: 0; }
+  .summary-quotes td > span, .summary-dest td > span { justify-self: start; }
+  .summary-quotes td:first-child a, .summary-dest td:first-child a { white-space: normal; overflow-wrap: anywhere; }
+  .summary-dest td.points::before { display: block; margin-bottom: 4px; }
+}

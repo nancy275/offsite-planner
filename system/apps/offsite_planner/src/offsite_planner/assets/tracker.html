@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en" class="look-sunseeker">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RFP tracker</title>
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/sunseeker.css">
+</head>
+<body data-page="RFP tracker">
+<header class="topbar">
+  <span data-trip="brand"></span>
+  <span class="center" data-trip="status"></span>
+  <nav class="views">
+    <a class="on" href="/">Tracker</a>
+    <a href="/overview">Location overview</a>
+    <a href="/summary">In brief</a>
+    <button id="edit-template" class="link">Email template</button>
+    <button id="edit-team" class="link" hidden>Events team</button>
+    <a id="settings-link" href="/settings" hidden>Settings</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>RFP <em>Tracker</em></h1>
+  <div class="counts" id="counts"></div>
+</section>
+
+<p class="setup-note" id="setup-note" hidden>Start here: fill in your trip's dates, rooms, budget and destinations on the <a href="/settings">Settings</a> page. Hotels appear here once your agent researches them.</p>
+<p class="read-only-note" id="read-only-note" hidden>Read-only view. You can browse everything here; only the organizer can make changes.</p>
+<p class="error" id="error" hidden></p>
+<p class="error" id="research-problems" hidden></p>
+
+<section class="filters">
+  <div class="chips" id="region-chips"></div>
+  <select id="status-filter">
+    <option value="">All statuses</option>
+    <option value="not_sent">Not sent</option>
+    <option value="sent">Sent</option>
+    <option value="follow_up">Follow-up due</option>
+    <option value="replied">Replied</option>
+    <option value="declined">Declined</option>
+    <option value="skip">Not contacting</option>
+  </select>
+</section>
+
+<main class="layout">
+  <table class="hotels">
+    <thead>
+      <tr><th>Hotel</th><th>Contact</th><th>Status</th><th>Option 1<br><span data-trip="option1_dates"></span></th><th>Option 2<br><span data-trip="option2_dates"></span></th><th></th></tr>
+    </thead>
+    <tbody id="rows"></tbody>
+  </table>
+  <aside class="panel" id="panel" hidden></aside>
+</main>
+
+<footer class="foot">
+  <span id="exploring">[Currently exploring: Lake Tahoe / Utah / Palm Springs / San Diego / Scottsdale / Sedona / Montana / Wyoming]</span>
+  <span>[Est. totals are <span data-trip="stay"></span>, before taxes, resort fees and group discounts]</span>
+  <span data-trip="footer"></span>
+</footer>
+
+<dialog id="template-dialog">
+  <form method="dialog">
+    <h2>Email template</h2>
+    <p class="hint">Write it once. <code>[hotel]</code> becomes each hotel's name when you open an email.</p>
+    <label>Subject <input id="tpl-subject"></label>
+    <label>Body <textarea id="tpl-body" rows="18"></textarea></label>
+    <div class="row-end"><button value="cancel" class="ghost">Cancel</button><button value="save" id="tpl-save">Save template</button></div>
+  </form>
+</dialog>
+
+<dialog id="team-dialog">
+  <form method="dialog">
+    <h2>Events team</h2>
+    <p class="hint">Who can see this tracker besides you. Put one email per line, the one they sign in with. Anyone else you share the planner with sees only the Location overview and In brief pages, without hotel contacts or notes. Only you can make changes either way.</p>
+    <label>Emails <textarea id="team-emails" rows="8" placeholder="name@example.com"></textarea></label>
+    <div class="row-end"><button value="cancel" class="ghost">Cancel</button><button value="save" id="team-save">Save team</button></div>
+  </form>
+</dialog>
+
+<script src="/assets/trip.js"></script>
+<script src="/assets/totals.js"></script>
+<script src="/assets/tracker.js"></script>
+<!--SHELL-->
+</body>
+</html>

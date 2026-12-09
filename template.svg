@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="240" height="160" role="img" aria-label="Offsite Planner: a hotel quote tracker grouped by destination">
+  <rect width="240" height="160" rx="10" fill="#f6efe2"/>
+  <!-- top bar -->
+  <rect x="0" y="0" width="240" height="26" rx="10" fill="#c4572a"/>
+  <rect x="0" y="16" width="240" height="10" fill="#c4572a"/>
+  <circle cx="16" cy="13" r="6" fill="#f6efe2"/>
+  <path d="M13 15.5 L16 9.5 L19 15.5 Z" fill="#c4572a"/>
+  <rect x="28" y="9" width="62" height="8" rx="2" fill="#f6efe2"/>
+  <rect x="150" y="9" width="24" height="8" rx="4" fill="#f6efe2" opacity="0.95"/>
+  <rect x="178" y="9" width="24" height="8" rx="4" fill="#f6efe2" opacity="0.6"/>
+  <rect x="206" y="9" width="24" height="8" rx="4" fill="#f6efe2" opacity="0.6"/>
+
+  <!-- destination group 1 -->
+  <rect x="12" y="34" width="54" height="7" rx="2" fill="#6b6b2e"/>
+  <rect x="72" y="35" width="30" height="5" rx="2" fill="#b8ad8e"/>
+  <g>
+    <rect x="12" y="46" width="216" height="18" rx="4" fill="#fffaf0" stroke="#e4d9c3"/>
+    <rect x="20" y="52" width="70" height="6" rx="2" fill="#3d3a33"/>
+    <rect x="132" y="50" width="34" height="10" rx="5" fill="#6b6b2e"/>
+    <rect x="138" y="53.5" width="22" height="3" rx="1.5" fill="#fffaf0"/>
+    <rect x="178" y="52" width="40" height="6" rx="2" fill="#c4572a"/>
+  </g>
+  <g>
+    <rect x="12" y="67" width="216" height="18" rx="4" fill="#fffaf0" stroke="#e4d9c3"/>
+    <rect x="20" y="73" width="56" height="6" rx="2" fill="#3d3a33"/>
+    <rect x="132" y="71" width="34" height="10" rx="5" fill="#e8b25a"/>
+    <rect x="138" y="74.5" width="22" height="3" rx="1.5" fill="#fffaf0"/>
+    <rect x="178" y="73" width="28" height="6" rx="2" fill="#d9cdb3"/>
+  </g>
+
+  <!-- destination group 2 -->
+  <rect x="12" y="94" width="44" height="7" rx="2" fill="#6b6b2e"/>
+  <rect x="62" y="95" width="26" height="5" rx="2" fill="#b8ad8e"/>
+  <g>
+    <rect x="12" y="106" width="216" height="18" rx="4" fill="#fffaf0" stroke="#e4d9c3"/>
+    <rect x="20" y="112" width="64" height="6" rx="2" fill="#3d3a33"/>
+    <rect x="132" y="110" width="34" height="10" rx="5" fill="#6b6b2e"/>
+    <rect x="138" y="113.5" width="22" height="3" rx="1.5" fill="#fffaf0"/>
+    <rect x="178" y="112" width="36" height="6" rx="2" fill="#c4572a"/>
+  </g>
+  <g>
+    <rect x="12" y="127" width="216" height="18" rx="4" fill="#fffaf0" stroke="#e4d9c3"/>
+    <rect x="20" y="133" width="48" height="6" rx="2" fill="#3d3a33"/>
+    <rect x="132" y="131" width="34" height="10" rx="5" fill="#d9cdb3"/>
+    <rect x="138" y="134.5" width="22" height="3" rx="1.5" fill="#fffaf0"/>
+    <rect x="178" y="133" width="28" height="6" rx="2" fill="#d9cdb3"/>
+  </g>
+
+  <!-- envelope: the request-for-proposal draft -->
+  <g transform="translate(196 90)">
+    <rect x="0" y="0" width="30" height="20" rx="3" fill="#c4572a"/>
+    <path d="M2 3 L15 12 L28 3" fill="none" stroke="#f6efe2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+</svg>

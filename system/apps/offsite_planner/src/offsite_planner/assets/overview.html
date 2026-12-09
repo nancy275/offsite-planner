@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en" class="look-sunseeker">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Location overview</title>
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/overview.css">
+<link rel="stylesheet" href="/assets/sunseeker.css">
+</head>
+<body data-page="location overview">
+<header class="topbar">
+  <span data-trip="brand"></span>
+  <span class="center" data-trip="reach"></span>
+  <nav class="views">
+    <a class="tracker-link" href="/">Tracker</a>
+    <a class="on" href="/overview">Location overview</a>
+    <a href="/summary">In brief</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Where <em>we</em> could <em>go</em></h1>
+  <div class="counts">
+    <div class="count">Destinations <b id="n-dest">&ndash;</b></div>
+    <div class="count">Hotels researched <b id="n-hotels">&ndash;</b></div>
+    <div class="count">Quotes in <b id="n-quotes">&ndash;</b></div>
+    <div class="count">Target rate <b data-trip="target"></b></div>
+    <div class="count">Est. total <b data-trip="target_total"></b> <span class="est-basis">(<span data-trip="stay"></span>)</span></div>
+  </div>
+</section>
+
+<p class="draft">[Draft] The sample weekends are suggestions. Hotel quotes appear here as replies are logged in the tracker.</p>
+
+<section class="glance">
+  <h3 class="band-label">At a glance</h3>
+  <table class="compare">
+    <thead><tr><th>Destination</th><th>Getting there</th><th>Weather</th><th>Typical rate<br><span class="est-basis">/ night &middot; est. total</span></th><th>The feel</th><th>Fit</th></tr></thead>
+    <tbody id="compare-rows"></tbody>
+  </table>
+</section>
+
+<main id="destinations"></main>
+
+<footer class="foot">
+  <span>[Rates are past-season estimates until hotels quote. Totals are <span data-trip="stay"></span>, before taxes, fees and group discounts]</span>
+  <span data-trip="footer"></span>
+</footer>
+
+<script src="/assets/trip.js"></script>
+<script src="/assets/totals.js"></script>
+<script src="/assets/present.js"></script>
+<script src="/assets/overview.js"></script>
+<!--SHELL-->
+</body>
+</html>
